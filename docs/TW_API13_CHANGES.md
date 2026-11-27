@@ -1,0 +1,57 @@
+# NotificationMaster Taiwan API 13 maintenance
+
+## Lineage
+
+- Upstream: <https://github.com/NightmareXIV/NotificationMaster> (remote `upstream`, default branch `master`). The fork <https://github.com/EnderWolf50/NotificationMaster> is remote `origin`.
+- Base: `7ff2f3921ebcdfa7eeb461b47400e340c556997a` ("7.3", 2025-08-07). No tag; `git describe --tags` gives `2.1.1.6-18-g7ff2f39`. At this commit `NotificationMaster/NotificationMaster.csproj` targets `net9.0-windows7.0` with `DalamudPackager` 13.0.0, `ECommons` 3.0.0.18-api13 (NuGet, not a submodule) and `Version` 2.1.1.11, and `NotificationMaster/NotificationMaster.json` declares `DalamudApiLevel` 13.
+- Evidence: the next first-parent upstream commit, `e15270b6d96e3ba999e9fc89dde114112dc5d2f2` ("7.4", 2025-12-18), has the base as its first parent. It moves the target framework to `net10.0-windows7.0`, `DalamudPackager` to 14.0.0, `ECommons` to 3.1.0.2, and the `NotificationMasterAPI` submodule from `b2dec96` to `c8da62b`.
+- Not included: `fdb64ea` ("Feature: Test button"), `75ef8e1` ("Feature: Support for basic auth in http") and `8674bc5` ("Hide basic auth unless debug build"), all 2025-11-05. They sit on a pull-request branch that starts at the base and reached upstream `master` only through merge `a83ba23` (2025-12-29), after the API 14 transition. They are API 13 code but were never part of an API 13 upstream release, and they add features, so they are left out.
+- Submodules: `NotificationMasterAPI` at `b2dec963ceb1a3b9f67306612c3a369f02bf6f4d`, as pinned by the base.
+- Other remotes compared: `reference`, <https://github.com/cycleapple/NotificationMaster> branch `api13-tw` (tip `3168c39`). Its merge base with upstream is `8674bc5`, and its two commits on top (`9df646f`, `3168c39`) translate the interface and change packaging metadata only. None of its changes is a Taiwan client fix, so none is ported.
+
+## Changes
+
+None. The branch is the upstream base unchanged, plus this record and `AGENTS.md`.
+
+## Build and package
+
+`$DALAMUD_HOME` (machine-local environment variable) points at the Taiwan Dalamud API 13 injector directory. The commands pass it explicitly as `DalamudLibPath`, which also reaches the `NotificationMasterAPI` project reference.
+
+Build command, run from the repository root after `git submodule update --init --recursive`:
+
+```bash
+dotnet restore NotificationMaster/NotificationMaster.csproj --locked-mode "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+dotnet build NotificationMaster/NotificationMaster.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+```
+
+The build warns that `NotificationMasterAPI` cannot resolve `ImGui.NET`; the API 13 Dalamud no longer ships it and the build succeeds without it.
+
+Last verified build: 2026-11-27, commit `7ff2f3921` (the base; the branch source is identical apart from documentation):
+
+- `DalamudApiLevel`: 13.
+- `AssemblyVersion`: 2.1.1.11.
+- Package: `NotificationMaster/bin/Release/NotificationMaster/latest.zip`.
+- `latest.zip` SHA-256: `b8666279972f8cf58d215105126a0bf94e14ce1ece57c55dc434dc4fa7bd4e2f`.
+
+## Runtime verification
+
+Confirmed in game: none.
+
+Mechanical checks, 2026-11-27:
+
+- The home repo's `scripts/sigscan.py` matched 2 of the 3 byte patterns in the checkout against the Taiwan `ffxiv_dx11.exe`. The one missing pattern, `E8 ?? ?? ?? ?? 0F 57 FF 48 85 C0` in `NotificationMaster/ActionManager.cs`, sits in a file that is commented out entirely, so it is never compiled. The `ShowLogMessage` hook in `NotificationMaster/Notificators/PartyFinder.cs` matched.
+- No plugin code switches on `ClientLanguage` or reads a sheet in a fixed language. Chat and mob-name matching compare against text the user enters, and party finder events use `LogMessage` row IDs, so no game text is hard-coded.
+
+Pending in the Taiwan client:
+
+- Load and reload NotificationMaster; the settings window opens.
+- Duty pop notification, including the 30-second reminder.
+- Party finder join, leave and delisting notifications (`LogMessage` IDs 981 to 986, 7448, 7451, 7452).
+- Chat message triggers with Traditional Chinese text, and mob pulled notifications with Traditional Chinese mob names.
+- GP restoration notification, including the potion cooldown check through `ActionManager`.
+- Login error notification on the `Dialogue` addon, map flag approach, and cutscene end.
+- Signatures inside the bundled `ECommons.dll` are not scanned. The plugin initializes ECommons with `Module.DalamudReflector` only, and the reference fork runs in game with the same `ECommons` 3.0.0.18-api13.
+
+## Rebase policy
+
+Do not fast-forward `api13` across the API 14 transition `e15270b`; the base is its first parent, so no newer first-parent upstream revision stays on API 13. The three pull-request commits listed under Lineage can be cherry-picked cleanly if their features are wanted. Review and cherry-pick any other later upstream fix individually, only once its API 13 compatibility is shown. Keep the base above when rebuilding or distributing this branch.
