@@ -59,7 +59,7 @@ c2c9b91c21	NotificationMaster/Gui/ConfigGui.cs	61	translate	P1	Chat message	Chat
 16de10efde	NotificationMaster/Gui/ConfigGui.cs	62	translate	P1	Duty pop	Duty=任務#Addon:2225:0;!Duty=副本任務專用#Addon:3770:0;!Duty=項目#Addon:15903:0;!Duty=任務輔助#MainCommand:43:5;!Duty=任務情報#MainCommandCategory:2:1	任務配對成功	
 204d0f7e6a	NotificationMaster/Gui/ConfigGui.cs	63	translate	P1	Connection error		連線錯誤	
 ccbf7ca869	NotificationMaster/Gui/ConfigGui.cs	64	translate	P1	Approaching map flag	flag=旗標#glossary	接近地圖旗標	glossary: map flag=地圖旗標
-55a7cd4497	NotificationMaster/Gui/ConfigGui.cs	65	translate	P1	Mob pulled		魔物被開怪	glossary: mob=魔物; glossary: pull=開怪
+55a7cd4497	NotificationMaster/Gui/ConfigGui.cs	65	translate	P1	Mob pulled	mob=魔物#glossary	魔物被開怪	glossary: mob=魔物; glossary: pull=開怪
 e66a948970	NotificationMaster/Gui/ConfigGui.cs	66	translate	P1	PartyFinder	Party Finder=隊員招募#Addon:2201:0	隊員招募	
 23de1914b5	NotificationMaster/Gui/ConfigGui.cs	75	translate	P0	Configuration saved		設定已儲存	
 8cd74eb046	NotificationMaster/Gui/ConfigGui.cs	89	preserve	-	{0}			
@@ -94,7 +94,7 @@ f877272a42	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	35	trans
 844338a5a1	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	37	translate	P1	Territory: {0}		區域：{0}	
 181185dbb7	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	41	translate	P1	Distance: {0}	Distance=距離#Addon:6691:0	距離：{0}	
 6376ef1aa2	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	45	translate	P1	When getting close to map flag if FFXIV is running in background:	flag=旗標#glossary	接近地圖旗標時，若 FFXIV 在背景執行：	glossary: map flag=地圖旗標
-f4adbcaf1a	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	46	translate	P1	Show tray notification		顯示系統匣通知	glossary: tray notification=系統匣通知
+f4adbcaf1a	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	46	translate	P1	Show tray notification	tray notification=系統匣通知#glossary	顯示系統匣通知	glossary: tray notification=系統匣通知
 fe15255bd1	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	47	translate	P1	Flash taskbar icon	!Flash=閃光#Addon:722:0	閃爍工作列圖示	
 89db74947e	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	48	translate	P1	Bring FFXIV to foreground		將 FFXIV 帶到前景	
 2457a5f2b9	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	49	translate	P1	Execute actions even if game is active	Execute=執行#Addon:103:0;!Execute=開始搜尋#Addon:327:0;!Execute=確認#Addon:3762:0;!Execute=發動胡思亂想#Addon:5633:0	即使遊戲在前景中也執行動作	
@@ -107,7 +107,7 @@ eb5a4f7e8f	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	60	trans
 5f0c2ee4ad	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	67	translate	P1	None available		無可用項目	placeholder list after 'You may use following placeholders:'
 3719112b25	NotificationMaster/Gui/Notificators/CfPopGui.cs	7	translate	P1	Enable		啟用	
 6f29fba7e3	NotificationMaster/Gui/Notificators/CfPopGui.cs	13	translate	P1	When duty pops, do the following if FFXIV is running in background:		任務配對成功時，若 FFXIV 在背景執行，執行以下動作：	
-e6c1c879ca	NotificationMaster/Gui/Notificators/CfPopGui.cs	14	translate	P1	Show tray notification		顯示系統匣通知	glossary: tray notification=系統匣通知
+e6c1c879ca	NotificationMaster/Gui/Notificators/CfPopGui.cs	14	translate	P1	Show tray notification	tray notification=系統匣通知#glossary	顯示系統匣通知	glossary: tray notification=系統匣通知
 4ae7e90907	NotificationMaster/Gui/Notificators/CfPopGui.cs	15	translate	P1	Flash taskbar icon	!Flash=閃光#Addon:722:0	閃爍工作列圖示	
 63d0bf21da	NotificationMaster/Gui/Notificators/CfPopGui.cs	16	translate	P1	Bring FFXIV to foreground		將 FFXIV 帶到前景	
 9c7b70bef0	NotificationMaster/Gui/Notificators/CfPopGui.cs	17	translate	P1	Execute actions even if game is active	Execute=執行#Addon:103:0;!Execute=開始搜尋#Addon:327:0;!Execute=確認#Addon:3762:0;!Execute=發動胡思亂想#Addon:5633:0	即使遊戲在前景中也執行動作	
@@ -116,7 +116,7 @@ c8b53ea45f	NotificationMaster/Gui/Notificators/CfPopGui.cs	20	translate	P1	Repea
 60569e1da3	NotificationMaster/Gui/Notificators/CfPopGui.cs	28	translate	P1	$N - name of the duty\n$T - time left to accept the duty	Time Left=剩餘時間#Addon:16223:0	$N - 任務名稱\n$T - 接受任務的剩餘時間	
 07f27c9689	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	12	translate	P1	Enable		啟用	
 a7c9d7eddf	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	19	translate	P1	When chat message matching any rule received, if FFXIV is running in background:		收到符合任一規則的聊天訊息時，若 FFXIV 在背景執行：	
-b894c14aa1	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	20	translate	P1	Show tray notification		顯示系統匣通知	glossary: tray notification=系統匣通知
+b894c14aa1	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	20	translate	P1	Show tray notification	tray notification=系統匣通知#glossary	顯示系統匣通知	glossary: tray notification=系統匣通知
 b19ad0c4d8	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	21	translate	P1	Flash taskbar icon	!Flash=閃光#Addon:722:0	閃爍工作列圖示	
 738909e773	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	22	translate	P1	Bring FFXIV to foreground		將 FFXIV 帶到前景	
 b464c5220a	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	23	translate	P1	Execute actions even if game is active	Execute=執行#Addon:103:0;!Execute=開始搜尋#Addon:327:0;!Execute=確認#Addon:3762:0;!Execute=發動胡思亂想#Addon:5633:0	即使遊戲在前景中也執行動作	
@@ -153,11 +153,11 @@ d45e5d029d	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	138	translate	P
 5812d29ebe	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	173	translate	P1	Error		錯誤	
 3f35b2fbba	NotificationMaster/Gui/Notificators/CutsceneGui.cs	7	translate	P1	Enable		啟用	
 8500768093	NotificationMaster/Gui/Notificators/CutsceneGui.cs	13	translate	P1	When cutscene ends do the following if FFXIV is running in background:	cutscene=過場動畫#glossary	過場動畫結束時，若 FFXIV 在背景執行，執行以下動作：	glossary: cutscene=過場動畫
-680e2a767e	NotificationMaster/Gui/Notificators/CutsceneGui.cs	14	translate	P1	Show tray notification		顯示系統匣通知	glossary: tray notification=系統匣通知
+680e2a767e	NotificationMaster/Gui/Notificators/CutsceneGui.cs	14	translate	P1	Show tray notification	tray notification=系統匣通知#glossary	顯示系統匣通知	glossary: tray notification=系統匣通知
 c1b9fad2a8	NotificationMaster/Gui/Notificators/CutsceneGui.cs	15	translate	P1	Flash taskbar icon	!Flash=閃光#Addon:722:0	閃爍工作列圖示	
 d7319b1ac4	NotificationMaster/Gui/Notificators/CutsceneGui.cs	16	translate	P1	Bring FFXIV to foreground		將 FFXIV 帶到前景	
 e4f72257e0	NotificationMaster/Gui/Notificators/CutsceneGui.cs	17	translate	P1	Execute actions even if game is active	Execute=執行#Addon:103:0;!Execute=開始搜尋#Addon:327:0;!Execute=確認#Addon:3762:0;!Execute=發動胡思亂想#Addon:5633:0	即使遊戲在前景中也執行動作	
-ffa70a2335	NotificationMaster/Gui/Notificators/CutsceneGui.cs	20	translate	P1	Zone locking:		區域限制：	
+ffa70a2335	NotificationMaster/Gui/Notificators/CutsceneGui.cs	20	translate	P1	Zone locking:	zone=區域#glossary	區域限制：	
 52aee03bdc	NotificationMaster/Gui/Notificators/CutsceneGui.cs	21	translate	P1	Only trigger in MSQ roulette dungeons	Duty Roulette: Main Scenario=隨機任務：主線任務#ContentRoulette:3:0	僅在隨機任務：主線任務的副本中觸發	
 b41c58938d	NotificationMaster/Gui/Notificators/CutsceneGui.cs	23	translate	P1	None available		無可用項目	placeholder list after 'You may use following placeholders:'
 5b72e17d7f	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	10	translate	P1	Enable		啟用	
@@ -171,7 +171,7 @@ dea9891e4d	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	23	translate	P1	Po
 2f034fcfb0	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	33	translate	P1	Suppress notification if no potential gathering places are around		附近沒有可能的採集點時不發送通知	
 1a60a616a8	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	36	translate	P1	If your GP is lower than targeted by not more than this amount, notification will not be sent upon regaining it.		若你的 GP 比目標值低不超過此數值，回復時將不會發送通知。	
 f437971241	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	38	translate	P1	Notification options:		通知選項：	
-40f6939216	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	39	translate	P1	Show tray notification		顯示系統匣通知	glossary: tray notification=系統匣通知
+40f6939216	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	39	translate	P1	Show tray notification	tray notification=系統匣通知#glossary	顯示系統匣通知	glossary: tray notification=系統匣通知
 9b3cee8a67	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	40	translate	P1	Flash taskbar icon	!Flash=閃光#Addon:722:0	閃爍工作列圖示	
 2326e86978	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	41	translate	P1	Bring FFXIV to foreground		將 FFXIV 帶到前景	
 e28de5d1c9	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	42	translate	P1	Execute actions even if game is active	Execute=執行#Addon:103:0;!Execute=開始搜尋#Addon:327:0;!Execute=確認#Addon:3762:0;!Execute=發動胡思亂想#Addon:5633:0	即使遊戲在前景中也執行動作	
@@ -180,7 +180,7 @@ e28de5d1c9	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	42	translate	P1	Ex
 6ab9376371	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	14	translate	P1	When server connection error occurs, do the following{0}:		發生伺服器連線錯誤時{0}，執行以下動作：	
 899722ea45	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	14	preserve	-				
 9335727868	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	14	translate	P1	 if FFXIV is running in background		，若 FFXIV 在背景執行	
-e503a02dd8	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	15	translate	P1	Show tray notification		顯示系統匣通知	glossary: tray notification=系統匣通知
+e503a02dd8	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	15	translate	P1	Show tray notification	tray notification=系統匣通知#glossary	顯示系統匣通知	glossary: tray notification=系統匣通知
 e7ea924112	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	16	translate	P1	Flash taskbar icon	!Flash=閃光#Addon:722:0	閃爍工作列圖示	
 52dc995696	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	17	translate	P1	Bring FFXIV to foreground		將 FFXIV 帶到前景	
 8b86312099	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	20	translate	P1	Execute actions even if game is active	Execute=執行#Addon:103:0;!Execute=開始搜尋#Addon:327:0;!Execute=確認#Addon:3762:0;!Execute=發動胡思亂想#Addon:5633:0	即使遊戲在前景中也執行動作	
@@ -188,23 +188,23 @@ d6c241feb8	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	22	translate	P1	
 c44300e265	NotificationMaster/Gui/Notificators/MobPulledGui.cs	7	preserve	-				
 d7466326dd	NotificationMaster/Gui/Notificators/MobPulledGui.cs	8	preserve	-				
 d7a74bd97a	NotificationMaster/Gui/Notificators/MobPulledGui.cs	12	translate	P1	Enable		啟用	
-4fd18baaef	NotificationMaster/Gui/Notificators/MobPulledGui.cs	26	translate	P1	Please note that is required that you CAN SEE the mob for plugin to detect it's pull.\n	plugin=插件#glossary	請注意，你必須「看得見」該魔物，插件才能偵測到牠被開怪。\n	glossary: mob=魔物; glossary: pull=開怪
+4fd18baaef	NotificationMaster/Gui/Notificators/MobPulledGui.cs	26	translate	P1	Please note that is required that you CAN SEE the mob for plugin to detect it's pull.\n	plugin=插件#glossary;mob=魔物#glossary;pull=開怪#glossary	請注意，你必須「看得見」該魔物，插件才能偵測到牠被開怪。\n	glossary: mob=魔物; glossary: pull=開怪
 c0706984cf	NotificationMaster/Gui/Notificators/MobPulledGui.cs	27	translate	P1	If your area is extremely congested, A ranks may disappear.\n		如果你所在的區域極度擁擠，A 級可能會消失。\n	
 bf2e78926c	NotificationMaster/Gui/Notificators/MobPulledGui.cs	28	translate	P1	S/SS should always be visible, however. Solution to this problem will come at a later date.		不過 S/SS 級應該總是可見。此問題的解決方案將於日後推出。	
-466e7f4261	NotificationMaster/Gui/Notificators/MobPulledGui.cs	29	translate	P1	When mob from list in specified zones is pulled, do the following{0}:		指定區域內清單中的魔物被開怪時{0}，執行以下動作：	glossary: mob=魔物; glossary: pull=開怪
+466e7f4261	NotificationMaster/Gui/Notificators/MobPulledGui.cs	29	translate	P1	When mob from list in specified zones is pulled, do the following{0}:	mob=魔物#glossary	指定區域內清單中的魔物被開怪時{0}，執行以下動作：	glossary: mob=魔物; glossary: pull=開怪
 09f645b799	NotificationMaster/Gui/Notificators/MobPulledGui.cs	29	preserve	-				
 f5339167a7	NotificationMaster/Gui/Notificators/MobPulledGui.cs	29	translate	P1	 if FFXIV is running in background		，若 FFXIV 在背景執行	
-535831d9a7	NotificationMaster/Gui/Notificators/MobPulledGui.cs	30	translate	P1	Show tray notification		顯示系統匣通知	glossary: tray notification=系統匣通知
+535831d9a7	NotificationMaster/Gui/Notificators/MobPulledGui.cs	30	translate	P1	Show tray notification	tray notification=系統匣通知#glossary	顯示系統匣通知	glossary: tray notification=系統匣通知
 1f1208536d	NotificationMaster/Gui/Notificators/MobPulledGui.cs	31	translate	P1	Flash taskbar icon	!Flash=閃光#Addon:722:0	閃爍工作列圖示	
 68dcbae887	NotificationMaster/Gui/Notificators/MobPulledGui.cs	32	translate	P1	Bring FFXIV to foreground		將 FFXIV 帶到前景	
 7445c6863e	NotificationMaster/Gui/Notificators/MobPulledGui.cs	34	translate	P1	Print warning in chat		在聊天中顯示警告	
 62c9d7ffde	NotificationMaster/Gui/Notificators/MobPulledGui.cs	35	translate	P1	Display an in-game toast	toast=快顯通知#glossary	顯示遊戲內快顯通知	glossary: toast=快顯通知
 d905fb321d	NotificationMaster/Gui/Notificators/MobPulledGui.cs	38	translate	P1	Execute actions even if game is active	Execute=執行#Addon:103:0;!Execute=開始搜尋#Addon:327:0;!Execute=確認#Addon:3762:0;!Execute=發動胡思亂想#Addon:5633:0	即使遊戲在前景中也執行動作	
-549cffdeee	NotificationMaster/Gui/Notificators/MobPulledGui.cs	41	translate	P1	$M - mob name		$M - 魔物名稱	glossary: mob=魔物; glossary: pull=開怪
+549cffdeee	NotificationMaster/Gui/Notificators/MobPulledGui.cs	41	translate	P1	$M - mob name	mob=魔物#glossary	$M - 魔物名稱	glossary: mob=魔物; glossary: pull=開怪
 512df4ddb3	NotificationMaster/Gui/Notificators/MobPulledGui.cs	42	translate	P1	List of watched mobs (currently contains {0})		監視的魔物清單（目前有 {0} 個）	
 299b18f411	NotificationMaster/Gui/Notificators/MobPulledGui.cs	42	internal-id	-				
 fe0d22776d	NotificationMaster/Gui/Notificators/MobPulledGui.cs	44	translate	P1	Allow deleting entries		允許刪除項目	
-c40a7f226a	NotificationMaster/Gui/Notificators/MobPulledGui.cs	48	translate	P1	Export mob names to clipboard		將魔物名稱匯出到剪貼簿	
+c40a7f226a	NotificationMaster/Gui/Notificators/MobPulledGui.cs	48	translate	P1	Export mob names to clipboard	mob=魔物#glossary	將魔物名稱匯出到剪貼簿	
 230abb4421	NotificationMaster/Gui/Notificators/MobPulledGui.cs	50	preserve	-	\n			
 8d581e2969	NotificationMaster/Gui/Notificators/MobPulledGui.cs	57	translate	P1	Delete		刪除	
 d0c92df5c2	NotificationMaster/Gui/Notificators/MobPulledGui.cs	65	translate	P1	Add mobs (one per line; case sensitive; extra spaces will be trimmed; duplicates will be removed)		新增魔物（每行一個；區分大小寫；多餘空格會被移除；重複項目會被移除）	
@@ -220,7 +220,7 @@ b103fade71	NotificationMaster/Gui/Notificators/MobPulledGui.cs	84	internal-id	-
 c4795b2c08	NotificationMaster/Gui/Notificators/MobPulledGui.cs	89	translate	P1	Only world zones	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0	僅限野外區域	world zone = open-world field area, not the World server
 2efa7bc0e6	NotificationMaster/Gui/Notificators/MobPulledGui.cs	91	translate	P1	Only selected		僅限已選取	
 7a72e4d694	NotificationMaster/Gui/Notificators/MobPulledGui.cs	107	preserve	-	{0} | {1}{2}			
-cf76a4db74	NotificationMaster/Gui/Notificators/MobPulledGui.cs	107	translate	P1	 (world zone)	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0	（野外區域）	
+cf76a4db74	NotificationMaster/Gui/Notificators/MobPulledGui.cs	107	translate	P1	 (world zone)	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0;zone=區域#glossary	（野外區域）	
 0f6e205ac0	NotificationMaster/Gui/Notificators/MobPulledGui.cs	107	preserve	-				
 b4fc9dd182	NotificationMaster/Gui/Notificators/MobPulledGui.cs	113	internal-id	-				
 195f43d553	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	9	translate	P1	Enable		啟用	
@@ -231,7 +231,7 @@ c0a25f9e8e	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	22	translate	P1
 8c7b1f3b17	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	33	translate	P1	When someone joins or leaves the party, or the party is delisted	Party=小隊#Addon:310:0	有人加入或離開小隊，或招募結束時	
 24a78cb500	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	37	translate	P1	When someone joins or leaves the party	Party=小隊#Addon:310:0	有人加入或離開小隊時	
 872c7f43e6	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	41	translate	P1	do the following if FFXIV is running in background: 		若 FFXIV 在背景執行，執行以下動作：	
-6f7ebf818e	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	43	translate	P1	Show tray notification		顯示系統匣通知	glossary: tray notification=系統匣通知
+6f7ebf818e	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	43	translate	P1	Show tray notification	tray notification=系統匣通知#glossary	顯示系統匣通知	glossary: tray notification=系統匣通知
 0fd7ddc46c	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	44	translate	P1	Flash taskbar icon	!Flash=閃光#Addon:722:0	閃爍工作列圖示	
 489e0ab32d	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	45	translate	P1	Bring FFXIV to foreground		將 FFXIV 帶到前景	
 78a276060d	NotificationMaster/Gui/SoundSettingsGui.cs	7	translate	P1	Play sound		播放音效	
@@ -297,7 +297,7 @@ a538eb3cdd	NotificationMaster/NotificationMaster.cs	114	preserve	-	r
 3557131f9f	NotificationMaster/NotificationMaster.cs	121	translate	P0	Invanid command		無效的指令	
 4de198de34	NotificationMaster/NotificationMaster.cs	140	preserve	-	/pnotify			
 6f5225ab96	NotificationMaster/NotificationMaster.json	4	hardcoded	P0	Notifies you about various events while your game is minimized.		在遊戲最小化時通知你各種事件。	
-cfd6bb33a1	NotificationMaster/NotificationMaster.json	5	hardcoded	P0	Currently supports notifications: chat messages, approaching map flag, duty found, ending of cutscenes, gp restoration, error during logging in, mob has been pulled.	flag=旗標#glossary	目前支援的通知：聊天訊息、接近地圖旗標、已找到任務、過場動畫結束、GP 回復、登入時發生錯誤、魔物被開怪。	glossary: mob=魔物; glossary: pull=開怪; glossary: map flag=地圖旗標; glossary: cutscene=過場動畫
+cfd6bb33a1	NotificationMaster/NotificationMaster.json	5	hardcoded	P0	Currently supports notifications: chat messages, approaching map flag, duty found, ending of cutscenes, gp restoration, error during logging in, mob has been pulled.	flag=旗標#glossary;mob=魔物#glossary	目前支援的通知：聊天訊息、接近地圖旗標、已找到任務、過場動畫結束、GP 回復、登入時發生錯誤、魔物被開怪。	glossary: mob=魔物; glossary: pull=開怪; glossary: map flag=地圖旗標; glossary: cutscene=過場動畫
 4d5130fc6c	NotificationMaster/Notificators/ApproachingMapFlag.cs	28	log	-	{0}\n{1}			
 65652c90f4	NotificationMaster/Notificators/ApproachingMapFlag.cs	28	log	-				
 062bc88d89	NotificationMaster/Notificators/ApproachingMapFlag.cs	58	log	-	{0} Distance reached, notification fired			
