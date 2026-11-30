@@ -22,7 +22,7 @@ internal unsafe class GpNotify : IDisposable
         Svc.Framework.Update += Tick;
         Svc.Commands.AddHandler("/gp", new CommandInfo(OnCommand)
         {
-            HelpMessage = "open config\n/gp <number> → set trigger GP amount"
+            HelpMessage = Loc.T("open config\n/gp <number> → set trigger GP amount")
         });
     }
 
@@ -39,18 +39,18 @@ internal unsafe class GpNotify : IDisposable
                 var newgp = int.Parse(arguments.Trim());
                 if(newgp < 0)
                 {
-                    Notify.Error("GP can't be negative");
+                    Notify.Error(Loc.T("GP can't be negative"));
                 }
                 else
                 {
                     p.cfg.gp_GPTreshold = newgp;
                     p.cfg.Save();
-                    Notify.Success("Trigger GP amount set to " + p.cfg.gp_GPTreshold);
+                    Notify.Success(Loc.T("Trigger GP amount set to ") + p.cfg.gp_GPTreshold);
                 }
             }
             catch(Exception e)
             {
-                Notify.Error("Error: " + e.Message);
+                Notify.Error(Loc.T("Error: ") + e.Message);
             }
         }
     }
@@ -87,7 +87,7 @@ internal unsafe class GpNotify : IDisposable
                     if(p.cfg.gp_AutoActivateWindow) Native.Impl.Activate();
                     if(p.cfg.gp_ShowToastNotification)
                     {
-                        TrayIconManager.ShowToast(gp + " GP ready!");
+                        TrayIconManager.ShowToast(gp + Loc.T(" GP ready!"));
                     }
 
                     if(p.cfg.gp_HttpRequestsEnable)

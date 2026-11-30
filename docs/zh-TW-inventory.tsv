@@ -1,0 +1,441 @@
+id	file	line	state	priority	en	terms	zh	note
+ab56c7a8f6	NotificationMaster/Audio/AudioPlayer.cs	24	parser	-	.dll			
+fa88e2f247	NotificationMaster/Audio/AudioPlayer.cs	26	preserve	-	.			
+ed13625c52	NotificationMaster/Audio/AudioPlayer.cs	29	log	-	Loading {0}			
+14dc541b5f	NotificationMaster/Audio/AudioPlayer.cs	35	log	-	Could not find LocalPlugin			
+c134568bca	NotificationMaster/Audio/AudioPlayer.cs	49	log	-	Starting audio player thread			
+4729ecb74a	NotificationMaster/Audio/AudioPlayer.cs	52	log	-	Audio player thread begins			
+129dfd2dc6	NotificationMaster/Audio/AudioPlayer.cs	60	log	-	Playlist count was not 0, skipping current item...			
+fe97f16de9	NotificationMaster/Audio/AudioPlayer.cs	64	log	-	Beginning playing {0}			
+38d4f87c3b	NotificationMaster/Audio/AudioPlayer.cs	67	preserve	-	NAudio			assembly name
+5c0c509c16	NotificationMaster/Audio/AudioPlayer.cs	67	preserve	-	NAudio.Wave.AudioFileReader			
+8357d6b582	NotificationMaster/Audio/AudioPlayer.cs	68	preserve	-	NAudio.WinForms			
+a1c8c3c40b	NotificationMaster/Audio/AudioPlayer.cs	68	preserve	-	NAudio.Wave.WaveOut			
+2a44377a27	NotificationMaster/Audio/AudioPlayer.cs	72	internal-id	-	Volume			reflection member name
+3ae0963706	NotificationMaster/Audio/AudioPlayer.cs	73	internal-id	-	Init			reflection member name
+4359890bd6	NotificationMaster/Audio/AudioPlayer.cs	74	internal-id	-	Play			reflection member name
+0b175830f5	NotificationMaster/Audio/AudioPlayer.cs	80	preserve	-	PlaybackState			
+e748c53081	NotificationMaster/Audio/AudioPlayer.cs	88	internal-id	-	Position			reflection member name
+5fd85bb88c	NotificationMaster/Audio/AudioPlayer.cs	89	internal-id	-	Play			reflection member name
+c99e6adc51	NotificationMaster/Audio/AudioPlayer.cs	98	log	-	Stopping device {0}			
+cae5ebdb15	NotificationMaster/Audio/AudioPlayer.cs	99	internal-id	-	Stop			reflection member name
+8b5ace2b9b	NotificationMaster/Audio/AudioPlayer.cs	101	internal-id	-	Dispose			reflection member name
+a720148453	NotificationMaster/Audio/AudioPlayer.cs	102	internal-id	-	Dispose			reflection member name
+66d2c39014	NotificationMaster/Audio/AudioPlayer.cs	106	log	-	\n			
+82b8470473	NotificationMaster/Audio/AudioPlayer.cs	106	log	-				
+116abd4852	NotificationMaster/Audio/AudioPlayer.cs	110	translate	P0	Error during playing audio file:\n{0}		播放音效檔案時發生錯誤：\n{0}	
+1302b76a85	NotificationMaster/Audio/AudioPlayer.cs	113	log	-	Stopping playing {0}			
+abc1b59750	NotificationMaster/Audio/AudioPlayer.cs	118	log	-	Not an error: 			
+9c19013137	NotificationMaster/Audio/AudioPlayer.cs	118	log	-	\n			
+cd919f5971	NotificationMaster/Audio/AudioPlayer.cs	118	log	-				
+739136477d	NotificationMaster/Audio/AudioPlayer.cs	122	log	-	\n			
+7bc9ca50bf	NotificationMaster/Audio/AudioPlayer.cs	122	log	-				
+a66a8a1533	NotificationMaster/Audio/AudioPlayer.cs	124	log	-	Stopping audio player thread			
+3ada9510fa	NotificationMaster/Audio/AudioPlayer.cs	137	log	-	Took extra {0}ms to add audio into playlist			
+9a0bec497f	NotificationMaster/Audio/AudioSelector.cs	26	log	-	Starting file selection			
+6679f1f891	NotificationMaster/Audio/AudioSelector.cs	33	log	-	With owner: {0:X16}			
+67eb20b576	NotificationMaster/Audio/AudioSelector.cs	39	preserve	-	Media foundation formats\u0000{0}			NUL-separated OS file dialog filter
+66e61e5221	NotificationMaster/Audio/AudioSelector.cs	40	preserve	-	\u0000All files\u0000*\u0000			NUL-separated OS file dialog filter
+7236546698	NotificationMaster/Audio/AudioSelector.cs	49	translate	P1	Select a sound file		選擇音效檔案	
+3643057edc	NotificationMaster/Audio/AudioSelector.cs	51	log	-	Preparing to call winapi			
+0734fb7152	NotificationMaster/Audio/AudioSelector.cs	59	log	-	Dialog closed			
+ae6f9d8264	NotificationMaster/Audio/AudioSelector.cs	63	log	-	\n			
+00ec366d4a	NotificationMaster/Audio/AudioSelector.cs	63	log	-				
+a3bb06f891	NotificationMaster/Audio/AudioSelector.cs	66	translate	P0	Error: {0}		錯誤：{0}	
+e03c4981d5	NotificationMaster/Audio/AudioSelector.cs	70	log	-	Ending file selection			
+5bde71a6b1	NotificationMaster/Audio/AudioSelector.cs	75	translate	P0	Failed to open file dialog		無法開啟檔案對話框	
+e8cab4031e	NotificationMaster/Configuration/HttpRequestElement.cs	7	preserve	-				
+2374571871	NotificationMaster/Configuration/HttpRequestElement.cs	8	preserve	-				
+e4f7d1d8ab	NotificationMaster/Configuration/SoundSettings.cs	8	preserve	-				
+b066791024	NotificationMaster/Gui/ConfigGui.cs	27	translate	P1	NotificationMaster is paused		NotificationMaster 已暫停	
+93e53a9748	NotificationMaster/Gui/ConfigGui.cs	31	translate	P1	 for {0:D2}:{1:D2}:{2:D2}		，剩餘 {0:D2}:{1:D2}:{2:D2}	
+3af95b9e67	NotificationMaster/Gui/ConfigGui.cs	36	preserve	-	NotificationMasterPauseWarning			
+19735ecb9e	NotificationMaster/Gui/ConfigGui.cs	49	translate	P0	NotificationMaster configuration		NotificationMaster 設定	
+2dcb97bb31	NotificationMaster/Gui/ConfigGui.cs	53	translate	P1	Awaiting file selection...		正在等待選擇檔案...	
+9aa07e9d52	NotificationMaster/Gui/ConfigGui.cs	58	internal-id	-				
+d31fee6df0	NotificationMaster/Gui/ConfigGui.cs	59	translate	P1	GP replenish		GP 回復	
+cb0cec6645	NotificationMaster/Gui/ConfigGui.cs	60	translate	P1	Cutscene ending	cutscene=過場動畫#glossary	過場動畫結束	glossary: cutscene=過場動畫
+c2c9b91c21	NotificationMaster/Gui/ConfigGui.cs	61	translate	P1	Chat message	Chat=聊天#Addon:1212:0	聊天訊息	
+16de10efde	NotificationMaster/Gui/ConfigGui.cs	62	translate	P1	Duty pop	Duty=任務#Addon:2225:0;!Duty=副本任務專用#Addon:3770:0;!Duty=項目#Addon:15903:0;!Duty=任務輔助#MainCommand:43:5;!Duty=任務情報#MainCommandCategory:2:1	任務配對成功	
+204d0f7e6a	NotificationMaster/Gui/ConfigGui.cs	63	translate	P1	Connection error		連線錯誤	
+ccbf7ca869	NotificationMaster/Gui/ConfigGui.cs	64	translate	P1	Approaching map flag	flag=旗標#glossary	接近地圖旗標	glossary: map flag=地圖旗標
+55a7cd4497	NotificationMaster/Gui/ConfigGui.cs	65	translate	P1	Mob pulled		魔物被開怪	glossary: mob=魔物; glossary: pull=開怪
+e66a948970	NotificationMaster/Gui/ConfigGui.cs	66	translate	P1	PartyFinder	Party Finder=隊員招募#Addon:2201:0	隊員招募	
+23de1914b5	NotificationMaster/Gui/ConfigGui.cs	75	translate	P0	Configuration saved		設定已儲存	
+8cd74eb046	NotificationMaster/Gui/ConfigGui.cs	89	preserve	-	{0}			
+fed32336b2	NotificationMaster/Gui/ConfigGui.cs	92	internal-id	-				
+ea4d436393	NotificationMaster/Gui/ConfigGui.cs	107	translate	P1	Unfortunately bringing FFXIV to foreground isn't very reliable function.\nIf it fails to work for you - not much can be done.		很遺憾，將 FFXIV 帶到前景的功能不太可靠。\n如果對你無效，也沒有什麼辦法。	
+c004f3d8fc	NotificationMaster/Gui/HttpMaster.cs	5	preserve	-	GET			HTTP method
+34584b41a1	NotificationMaster/Gui/HttpMaster.cs	5	preserve	-	POST			HTTP method
+c3d6c92468	NotificationMaster/Gui/HttpMaster.cs	5	preserve	-	JSON POST			HTTP method
+ed7900f82c	NotificationMaster/Gui/HttpMaster.cs	7	preserve	-				
+1a0b19df86	NotificationMaster/Gui/HttpMaster.cs	9	internal-id	-				
+4797ce309b	NotificationMaster/Gui/HttpMaster.cs	11	translate	P1	Perform following HTTP requests:		執行以下 HTTP 請求：	
+c759dca171	NotificationMaster/Gui/HttpMaster.cs	13	translate	P1	You may use following placeholders:\n	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你可以使用以下預留位置：\n	
+4a1668271e	NotificationMaster/Gui/HttpMaster.cs	14	translate	P1	-  Add  -		-  新增  -	
+1e21fb6bd1	NotificationMaster/Gui/HttpMaster.cs	23	translate	P1	Delete		刪除	
+5a2e46c2e1	NotificationMaster/Gui/HttpMaster.cs	27	translate	P1	Hold CTRL + click to delete	Hold=按住#Addon:7793:0;!Hold=保留#Addon:8136:0	按住 CTRL + 點擊以刪除	
+179afe41a4	NotificationMaster/Gui/HttpMaster.cs	29	translate	P1	URL:		URL：	
+027a6e731b	NotificationMaster/Gui/HttpMaster.cs	32	internal-id	-				
+be5df96f4f	NotificationMaster/Gui/HttpMaster.cs	35	internal-id	-				
+cb8e9220d6	NotificationMaster/Gui/HttpMaster.cs	36	translate	P1	Content:		內容：	
+30191ffe90	NotificationMaster/Gui/HttpMaster.cs	37	internal-id	-				
+0a01070cd3	NotificationMaster/Gui/HttpMaster.cs	37	internal-id	-	AAAAAAAA			text-size measure, never drawn
+2563630d6a	NotificationMaster/Gui/HttpMaster.cs	50	log	-	Error: {0}\n{1}			
+5864011450	NotificationMaster/Gui/HttpMaster.cs	50	log	-				
+bff3086112	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	11	translate	P1	Enable		啟用	
+6e6def5490	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	21	translate	P1	Debug info: 		除錯資訊：	
+241ffd15a1	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	23	translate	P1	Flag state: {0}	flag=旗標#glossary	旗標狀態：{0}	glossary: map flag=地圖旗標
+ac110f3141	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	25	translate	P1	Flag territory: {0}	flag=旗標#glossary	旗標區域：{0}	
+62b7efca40	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	27	translate	P1	Flag X: {0}	flag=旗標#glossary	旗標 X：{0}	
+74cde2f5c8	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	29	translate	P1	Flag Y: {0}	flag=旗標#glossary	旗標 Y：{0}	
+2d8c661cbb	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	33	translate	P1	Player X: {0}	Player=玩家#Addon:973:0	玩家 X：{0}	
+f877272a42	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	35	translate	P1	Player Y: {0}	Player=玩家#Addon:973:0	玩家 Y：{0}	
+844338a5a1	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	37	translate	P1	Territory: {0}		區域：{0}	
+181185dbb7	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	41	translate	P1	Distance: {0}	Distance=距離#Addon:6691:0	距離：{0}	
+6376ef1aa2	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	45	translate	P1	When getting close to map flag if FFXIV is running in background:	flag=旗標#glossary	接近地圖旗標時，若 FFXIV 在背景執行：	glossary: map flag=地圖旗標
+f4adbcaf1a	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	46	translate	P1	Show tray notification		顯示系統匣通知	glossary: tray notification=系統匣通知
+fe15255bd1	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	47	translate	P1	Flash taskbar icon	!Flash=閃光#Addon:722:0	閃爍工作列圖示	
+89db74947e	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	48	translate	P1	Bring FFXIV to foreground		將 FFXIV 帶到前景	
+2457a5f2b9	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	49	translate	P1	Execute actions even if game is active	Execute=執行#Addon:103:0;!Execute=開始搜尋#Addon:327:0;!Execute=確認#Addon:3762:0;!Execute=發動胡思亂想#Addon:5633:0	即使遊戲在前景中也執行動作	
+9c17af728d	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	52	translate	P1	Distance to marker	Distance=距離#Addon:6691:0	與標記的距離	
+3c87951075	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	53	translate	P1	Note: this is in-game coordinates distance, not map coordinates distance.		注意：這是遊戲內座標的距離，而非地圖座標的距離。	
+4186131935	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	56	translate	P1	You are currently {0:0} yalms away from currently set marker.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你目前距離已設定的標記 {0:0} 星碼。	glossary: yalm=星碼 (Taiwan quest text quest/047/ChrHdb832_04719:101 「約1360星碼」)
+eb5a4f7e8f	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	60	translate	P1	Set flag on your map to see your current distance to it	flag=旗標#glossary	在地圖上設定旗標以查看你目前與它的距離	
+9cbf95dc6d	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	62	translate	P1	Also trigger on crossing X/Y flag axis before reaching set distance	flag=旗標#glossary	在到達設定距離之前，越過旗標的 X/Y 軸時也會觸發	
+90bbc796f5	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	64	translate	P1	Axis cross tolerance		越軸容許值	
+5f0c2ee4ad	NotificationMaster/Gui/Notificators/ApproachingMapFlagGui.cs	67	translate	P1	None available		無可用項目	placeholder list after 'You may use following placeholders:'
+3719112b25	NotificationMaster/Gui/Notificators/CfPopGui.cs	7	translate	P1	Enable		啟用	
+6f29fba7e3	NotificationMaster/Gui/Notificators/CfPopGui.cs	13	translate	P1	When duty pops, do the following if FFXIV is running in background:		任務配對成功時，若 FFXIV 在背景執行，執行以下動作：	
+e6c1c879ca	NotificationMaster/Gui/Notificators/CfPopGui.cs	14	translate	P1	Show tray notification		顯示系統匣通知	glossary: tray notification=系統匣通知
+4ae7e90907	NotificationMaster/Gui/Notificators/CfPopGui.cs	15	translate	P1	Flash taskbar icon	!Flash=閃光#Addon:722:0	閃爍工作列圖示	
+63d0bf21da	NotificationMaster/Gui/Notificators/CfPopGui.cs	16	translate	P1	Bring FFXIV to foreground		將 FFXIV 帶到前景	
+9c7b70bef0	NotificationMaster/Gui/Notificators/CfPopGui.cs	17	translate	P1	Execute actions even if game is active	Execute=執行#Addon:103:0;!Execute=開始搜尋#Addon:327:0;!Execute=確認#Addon:3762:0;!Execute=發動胡思亂想#Addon:5633:0	即使遊戲在前景中也執行動作	
+c8b53ea45f	NotificationMaster/Gui/Notificators/CfPopGui.cs	20	translate	P1	Repeat in 30 seconds if invitation still not accepted		若仍未接受邀請，30 秒後重複	
+7cd704d47c	NotificationMaster/Gui/Notificators/CfPopGui.cs	24	translate	P1	Only notify when 15 seconds are left		僅在剩下 15 秒時通知	
+60569e1da3	NotificationMaster/Gui/Notificators/CfPopGui.cs	28	translate	P1	$N - name of the duty\n$T - time left to accept the duty	Time Left=剩餘時間#Addon:16223:0	$N - 任務名稱\n$T - 接受任務的剩餘時間	
+07f27c9689	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	12	translate	P1	Enable		啟用	
+a7c9d7eddf	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	19	translate	P1	When chat message matching any rule received, if FFXIV is running in background:		收到符合任一規則的聊天訊息時，若 FFXIV 在背景執行：	
+b894c14aa1	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	20	translate	P1	Show tray notification		顯示系統匣通知	glossary: tray notification=系統匣通知
+b19ad0c4d8	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	21	translate	P1	Flash taskbar icon	!Flash=閃光#Addon:722:0	閃爍工作列圖示	
+738909e773	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	22	translate	P1	Bring FFXIV to foreground		將 FFXIV 帶到前景	
+b464c5220a	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	23	translate	P1	Execute actions even if game is active	Execute=執行#Addon:103:0;!Execute=開始搜尋#Addon:327:0;!Execute=確認#Addon:3762:0;!Execute=發動胡思亂想#Addon:5633:0	即使遊戲在前景中也執行動作	
+0f24305152	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	27	translate	P1	$S - sender\n$M - message\n$T - chat type		$S - 發送者\n$M - 訊息\n$T - 聊天類型	
+7902cbc851	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	29	translate	P1	Triggers		觸發條件	
+c7e29ca992	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	32	translate	P1	Add		新增	
+7e0e12ced1	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	42	translate	P1	Type		類型	
+ae429200d7	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	44	translate	P1	Sender		發送者	
+f007c49645	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	46	translate	P1	Message		訊息	
+58be854e59	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	48	translate	P1	Search mode		搜尋模式	
+2fe32e8aaa	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	50	translate	P1	Del		刪除	
+f4f1703f80	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	58	internal-id	-				
+4f22f5e61b	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	58	translate	P1	Any		任何	
+04ff0d9044	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	58	translate	P1	{0} types		{0} 種類型	
+e2718ca36e	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	77	internal-id	-				
+da29416616	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	79	translate	P1	Add custom type		新增自訂類型	
+71b42e02fe	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	88	internal-id	-				
+433dc83ee8	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	91	internal-id	-				
+11de047291	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	94	internal-id	-				
+6aa95cfcbb	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	96	preserve	-	[X]			
+5c65f19d8d	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	102	translate	P1	Exceptions:		例外：	
+b8bc9eb4a1	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	104	translate	P1	No flashing		不閃爍	
+820a34d73d	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	106	translate	P1	No bring to foreground		不帶到前景	
+12890b5082	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	108	translate	P1	No toast	toast=快顯通知#glossary	不顯示快顯通知	glossary: toast=快顯通知
+d3a92f623d	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	110	translate	P1	No HTTP		不傳送 HTTP	
+cf8673515e	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	123	log	-	\n			
+cc145d0d48	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	127	translate	P1	Message log		訊息記錄	
+21f6c13773	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	130	translate	P1	Pause log		暫停記錄	
+636e33e616	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	134	translate	P1	Type		類型	
+b3698b27e2	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	136	translate	P1	Sender		發送者	
+d45e5d029d	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	138	translate	P1	Message		訊息	
+1fc2e443ae	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	147	preserve	-	{0}/{1}			
+73f8cacd73	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	157	internal-id	-				
+5812d29ebe	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	173	translate	P1	Error		錯誤	
+3f35b2fbba	NotificationMaster/Gui/Notificators/CutsceneGui.cs	7	translate	P1	Enable		啟用	
+8500768093	NotificationMaster/Gui/Notificators/CutsceneGui.cs	13	translate	P1	When cutscene ends do the following if FFXIV is running in background:	cutscene=過場動畫#glossary	過場動畫結束時，若 FFXIV 在背景執行，執行以下動作：	glossary: cutscene=過場動畫
+680e2a767e	NotificationMaster/Gui/Notificators/CutsceneGui.cs	14	translate	P1	Show tray notification		顯示系統匣通知	glossary: tray notification=系統匣通知
+c1b9fad2a8	NotificationMaster/Gui/Notificators/CutsceneGui.cs	15	translate	P1	Flash taskbar icon	!Flash=閃光#Addon:722:0	閃爍工作列圖示	
+d7319b1ac4	NotificationMaster/Gui/Notificators/CutsceneGui.cs	16	translate	P1	Bring FFXIV to foreground		將 FFXIV 帶到前景	
+e4f72257e0	NotificationMaster/Gui/Notificators/CutsceneGui.cs	17	translate	P1	Execute actions even if game is active	Execute=執行#Addon:103:0;!Execute=開始搜尋#Addon:327:0;!Execute=確認#Addon:3762:0;!Execute=發動胡思亂想#Addon:5633:0	即使遊戲在前景中也執行動作	
+ffa70a2335	NotificationMaster/Gui/Notificators/CutsceneGui.cs	20	translate	P1	Zone locking:		區域限制：	
+52aee03bdc	NotificationMaster/Gui/Notificators/CutsceneGui.cs	21	translate	P1	Only trigger in MSQ roulette dungeons	Duty Roulette: Main Scenario=隨機任務：主線任務#ContentRoulette:3:0	僅在隨機任務：主線任務的副本中觸發	
+b41c58938d	NotificationMaster/Gui/Notificators/CutsceneGui.cs	23	translate	P1	None available		無可用項目	placeholder list after 'You may use following placeholders:'
+5b72e17d7f	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	10	translate	P1	Enable		啟用	
+7d68d4aceb	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	19	translate	P1	Debug info: 		除錯資訊：	
+bd12a79cc4	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	21	translate	P1	Nodes around: {0}		附近的採集點：{0}	
+dea9891e4d	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	23	translate	P1	Potion cooldown: {0}		強心劑冷卻：{0}	Potion here is the GP cordial (強心劑, Item:6141)
+1632e327b7	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	27	translate	P1	Notify upon reaching this amount of GP		GP 達到此數值時通知	
+0f78e31f65	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	28	translate	P1	Use command /gp <number> to quickly change this amount		使用指令 /gp <數值> 快速變更此數值	
+67f5d9e579	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	30	translate	P1	Potion capacity		強心劑回復量	Potion here is the GP cordial (強心劑, Item:6141)
+0f65228e52	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	32	translate	P1	Tolerance		容許值	
+2f034fcfb0	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	33	translate	P1	Suppress notification if no potential gathering places are around		附近沒有可能的採集點時不發送通知	
+1a60a616a8	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	36	translate	P1	If your GP is lower than targeted by not more than this amount, notification will not be sent upon regaining it.		若你的 GP 比目標值低不超過此數值，回復時將不會發送通知。	
+f437971241	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	38	translate	P1	Notification options:		通知選項：	
+40f6939216	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	39	translate	P1	Show tray notification		顯示系統匣通知	glossary: tray notification=系統匣通知
+9b3cee8a67	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	40	translate	P1	Flash taskbar icon	!Flash=閃光#Addon:722:0	閃爍工作列圖示	
+2326e86978	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	41	translate	P1	Bring FFXIV to foreground		將 FFXIV 帶到前景	
+e28de5d1c9	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	42	translate	P1	Execute actions even if game is active	Execute=執行#Addon:103:0;!Execute=開始搜尋#Addon:327:0;!Execute=確認#Addon:3762:0;!Execute=發動胡思亂想#Addon:5633:0	即使遊戲在前景中也執行動作	
+136ee92696	NotificationMaster/Gui/Notificators/GpNotifyGui.cs	46	translate	P1	$G - available GP		$G - 可用的 GP	
+05dd7a74dc	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	7	translate	P1	Enable		啟用	
+6ab9376371	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	14	translate	P1	When server connection error occurs, do the following{0}:		發生伺服器連線錯誤時{0}，執行以下動作：	
+899722ea45	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	14	preserve	-				
+9335727868	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	14	translate	P1	 if FFXIV is running in background		，若 FFXIV 在背景執行	
+e503a02dd8	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	15	translate	P1	Show tray notification		顯示系統匣通知	glossary: tray notification=系統匣通知
+e7ea924112	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	16	translate	P1	Flash taskbar icon	!Flash=閃光#Addon:722:0	閃爍工作列圖示	
+52dc995696	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	17	translate	P1	Bring FFXIV to foreground		將 FFXIV 帶到前景	
+8b86312099	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	20	translate	P1	Execute actions even if game is active	Execute=執行#Addon:103:0;!Execute=開始搜尋#Addon:327:0;!Execute=確認#Addon:3762:0;!Execute=發動胡思亂想#Addon:5633:0	即使遊戲在前景中也執行動作	
+d6c241feb8	NotificationMaster/Gui/Notificators/LoginErrorGui.cs	22	translate	P1	None		無	placeholder list after 'You may use following placeholders:'
+c44300e265	NotificationMaster/Gui/Notificators/MobPulledGui.cs	7	preserve	-				
+d7466326dd	NotificationMaster/Gui/Notificators/MobPulledGui.cs	8	preserve	-				
+d7a74bd97a	NotificationMaster/Gui/Notificators/MobPulledGui.cs	12	translate	P1	Enable		啟用	
+4fd18baaef	NotificationMaster/Gui/Notificators/MobPulledGui.cs	26	translate	P1	Please note that is required that you CAN SEE the mob for plugin to detect it's pull.\n	plugin=插件#glossary	請注意，你必須「看得見」該魔物，插件才能偵測到牠被開怪。\n	glossary: mob=魔物; glossary: pull=開怪
+c0706984cf	NotificationMaster/Gui/Notificators/MobPulledGui.cs	27	translate	P1	If your area is extremely congested, A ranks may disappear.\n		如果你所在的區域極度擁擠，A 級可能會消失。\n	
+bf2e78926c	NotificationMaster/Gui/Notificators/MobPulledGui.cs	28	translate	P1	S/SS should always be visible, however. Solution to this problem will come at a later date.		不過 S/SS 級應該總是可見。此問題的解決方案將於日後推出。	
+466e7f4261	NotificationMaster/Gui/Notificators/MobPulledGui.cs	29	translate	P1	When mob from list in specified zones is pulled, do the following{0}:		指定區域內清單中的魔物被開怪時{0}，執行以下動作：	glossary: mob=魔物; glossary: pull=開怪
+09f645b799	NotificationMaster/Gui/Notificators/MobPulledGui.cs	29	preserve	-				
+f5339167a7	NotificationMaster/Gui/Notificators/MobPulledGui.cs	29	translate	P1	 if FFXIV is running in background		，若 FFXIV 在背景執行	
+535831d9a7	NotificationMaster/Gui/Notificators/MobPulledGui.cs	30	translate	P1	Show tray notification		顯示系統匣通知	glossary: tray notification=系統匣通知
+1f1208536d	NotificationMaster/Gui/Notificators/MobPulledGui.cs	31	translate	P1	Flash taskbar icon	!Flash=閃光#Addon:722:0	閃爍工作列圖示	
+68dcbae887	NotificationMaster/Gui/Notificators/MobPulledGui.cs	32	translate	P1	Bring FFXIV to foreground		將 FFXIV 帶到前景	
+7445c6863e	NotificationMaster/Gui/Notificators/MobPulledGui.cs	34	translate	P1	Print warning in chat		在聊天中顯示警告	
+62c9d7ffde	NotificationMaster/Gui/Notificators/MobPulledGui.cs	35	translate	P1	Display an in-game toast	toast=快顯通知#glossary	顯示遊戲內快顯通知	glossary: toast=快顯通知
+d905fb321d	NotificationMaster/Gui/Notificators/MobPulledGui.cs	38	translate	P1	Execute actions even if game is active	Execute=執行#Addon:103:0;!Execute=開始搜尋#Addon:327:0;!Execute=確認#Addon:3762:0;!Execute=發動胡思亂想#Addon:5633:0	即使遊戲在前景中也執行動作	
+549cffdeee	NotificationMaster/Gui/Notificators/MobPulledGui.cs	41	translate	P1	$M - mob name		$M - 魔物名稱	glossary: mob=魔物; glossary: pull=開怪
+512df4ddb3	NotificationMaster/Gui/Notificators/MobPulledGui.cs	42	translate	P1	List of watched mobs (currently contains {0})		監視的魔物清單（目前有 {0} 個）	
+299b18f411	NotificationMaster/Gui/Notificators/MobPulledGui.cs	42	internal-id	-				
+fe0d22776d	NotificationMaster/Gui/Notificators/MobPulledGui.cs	44	translate	P1	Allow deleting entries		允許刪除項目	
+c40a7f226a	NotificationMaster/Gui/Notificators/MobPulledGui.cs	48	translate	P1	Export mob names to clipboard		將魔物名稱匯出到剪貼簿	
+230abb4421	NotificationMaster/Gui/Notificators/MobPulledGui.cs	50	preserve	-	\n			
+8d581e2969	NotificationMaster/Gui/Notificators/MobPulledGui.cs	57	translate	P1	Delete		刪除	
+d0c92df5c2	NotificationMaster/Gui/Notificators/MobPulledGui.cs	65	translate	P1	Add mobs (one per line; case sensitive; extra spaces will be trimmed; duplicates will be removed)		新增魔物（每行一個；區分大小寫；多餘空格會被移除；重複項目會被移除）	
+1d07e5cd2d	NotificationMaster/Gui/Notificators/MobPulledGui.cs	66	preserve	-				
+1074a19e4f	NotificationMaster/Gui/Notificators/MobPulledGui.cs	67	internal-id	-	AAAAAAAA			text-size measure, never drawn
+506a93c8e3	NotificationMaster/Gui/Notificators/MobPulledGui.cs	68	translate	P1	Add mobs		新增魔物	
+7352856005	NotificationMaster/Gui/Notificators/MobPulledGui.cs	70	preserve	-	\n			
+d8936fe473	NotificationMaster/Gui/Notificators/MobPulledGui.cs	78	internal-id	-				
+0bbdc4ba08	NotificationMaster/Gui/Notificators/MobPulledGui.cs	84	translate	P1	List of territories where module will be enabled, currently has {0} entries		啟用此模組的區域清單，目前有 {0} 個項目	
+b103fade71	NotificationMaster/Gui/Notificators/MobPulledGui.cs	84	internal-id	-				
+21603a06e3	NotificationMaster/Gui/Notificators/MobPulledGui.cs	87	internal-id	-				
+21a2f15953	NotificationMaster/Gui/Notificators/MobPulledGui.cs	87	translate	P1	Filter...		篩選...	
+c4795b2c08	NotificationMaster/Gui/Notificators/MobPulledGui.cs	89	translate	P1	Only world zones	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0	僅限野外區域	world zone = open-world field area, not the World server
+2efa7bc0e6	NotificationMaster/Gui/Notificators/MobPulledGui.cs	91	translate	P1	Only selected		僅限已選取	
+7a72e4d694	NotificationMaster/Gui/Notificators/MobPulledGui.cs	107	preserve	-	{0} | {1}{2}			
+cf76a4db74	NotificationMaster/Gui/Notificators/MobPulledGui.cs	107	translate	P1	 (world zone)	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0	（野外區域）	
+0f6e205ac0	NotificationMaster/Gui/Notificators/MobPulledGui.cs	107	preserve	-				
+b4fc9dd182	NotificationMaster/Gui/Notificators/MobPulledGui.cs	113	internal-id	-				
+195f43d553	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	9	translate	P1	Enable		啟用	
+273f9c9a17	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	15	translate	P1	Only when the party fills up	Party=小隊#Addon:310:0	僅在小隊滿員時	
+7e2c8b7cad	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	16	translate	P1	Notify if the party is delisted		招募結束時通知	
+c0a25f9e8e	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	22	translate	P1	When the party fills or is delisted	Party=小隊#Addon:310:0	小隊滿員或招募結束時	
+7ca14448f9	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	26	translate	P1	When the party fills	Party=小隊#Addon:310:0	小隊滿員時	
+8c7b1f3b17	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	33	translate	P1	When someone joins or leaves the party, or the party is delisted	Party=小隊#Addon:310:0	有人加入或離開小隊，或招募結束時	
+24a78cb500	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	37	translate	P1	When someone joins or leaves the party	Party=小隊#Addon:310:0	有人加入或離開小隊時	
+872c7f43e6	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	41	translate	P1	do the following if FFXIV is running in background: 		若 FFXIV 在背景執行，執行以下動作：	
+6f7ebf818e	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	43	translate	P1	Show tray notification		顯示系統匣通知	glossary: tray notification=系統匣通知
+0fd7ddc46c	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	44	translate	P1	Flash taskbar icon	!Flash=閃光#Addon:722:0	閃爍工作列圖示	
+489e0ab32d	NotificationMaster/Gui/Notificators/PartyFinderGui.cs	45	translate	P1	Bring FFXIV to foreground		將 FFXIV 帶到前景	
+78a276060d	NotificationMaster/Gui/SoundSettingsGui.cs	7	translate	P1	Play sound		播放音效	
+b07e149e58	NotificationMaster/Gui/SoundSettingsGui.cs	10	translate	P1	Path to file: 		檔案路徑：	
+eae8cd536e	NotificationMaster/Gui/SoundSettingsGui.cs	13	internal-id	-				
+f16e39df89	NotificationMaster/Gui/SoundSettingsGui.cs	15	translate	P1	Browse...		瀏覽...	
+f4b04c59ac	NotificationMaster/Gui/SoundSettingsGui.cs	19	translate	P1	Test		測試	
+86708422b0	NotificationMaster/Gui/SoundSettingsGui.cs	24	translate	P1	Stop		停止	
+fddf52ee4b	NotificationMaster/Gui/SoundSettingsGui.cs	29	translate	P1	Stop playing once game is focused		遊戲取得焦點時停止播放	
+2d747ebac1	NotificationMaster/Gui/SoundSettingsGui.cs	34	translate	P1	Repeat		重複	
+0cce37067a	NotificationMaster/Gui/SoundSettingsGui.cs	39	translate	P1	|  Volume: 		|  音量：	
+6ad4424790	NotificationMaster/Gui/SoundSettingsGui.cs	42	internal-id	-				
+bde7eff345	NotificationMaster/HttpMaster.cs	27	log	-	Preparing http request			
+b23ef471d3	NotificationMaster/HttpMaster.cs	34	external-schema	-	application/json			HTTP content type
+51f465be08	NotificationMaster/HttpMaster.cs	34	external-schema	-	application/x-www-form-urlencoded			HTTP content type
+33e560ca76	NotificationMaster/HttpMaster.cs	37	log	-	Preparing to send http request			
+81d7562443	NotificationMaster/HttpMaster.cs	42	log	-	Error while sending a request: {0}\n{1}			
+6cb19643ce	NotificationMaster/HttpMaster.cs	42	log	-				
+d801175e97	NotificationMaster/HttpMaster.cs	43	translate	P0	[NotificationMaster] Error occurred while sending an HTTP request: {0}		[NotificationMaster] 傳送 HTTP 請求時發生錯誤：{0}	
+369780d98c	NotificationMaster/IPC.cs	31	log	-	{0} requests to bring game foreground			
+31fd8f8c6e	NotificationMaster/IPC.cs	46	log	-	{0} requests to stop sound			
+bf701575ce	NotificationMaster/IPC.cs	61	log	-	{0} requests to play {1} at vol={2}, repeat={3}, stopOnceFocused={4}			
+db2ac49a4d	NotificationMaster/IPC.cs	83	log	-	{0} requests to flash taskbar icon			
+e4f6f9d38e	NotificationMaster/IPC.cs	98	log	-	{0} requests to display notification:\n{1}\n{2}			
+b026492cab	NotificationMaster/Interop/Native.cs	89	preserve	-	Comdlg32.dll			
+b6c190c913	NotificationMaster/Interop/Native.cs	92	preserve	-	user32.dll			
+1720a98ecc	NotificationMaster/Interop/Native.cs	95	preserve	-	user32.dll			
+1821a5148b	NotificationMaster/Interop/Native.cs	98	preserve	-	user32.dll			
+0fd7e95cd5	NotificationMaster/Interop/Native.cs	102	preserve	-	user32.dll			
+d9c6fa44ab	NotificationMaster/Interop/Native.cs	106	preserve	-	user32.dll			
+2821627b28	NotificationMaster/Interop/Native.cs	110	preserve	-	user32.dll			
+f663de62ae	NotificationMaster/Interop/Native.cs	114	preserve	-	user32.dll			
+2a1f359e3b	NotificationMaster/Interop/Native.cs	124	log	-	FlashWindow begins with hwid={0:X16}			
+92c41dd8a1	NotificationMaster/Interop/Native.cs	138	log	-	Failed to find FFXIV window, somehow.			
+2127b8b1c2	NotificationMaster/Interop/Native.cs	145	log	-	Bringing FFXIV foreground.			
+ce2a485c43	NotificationMaster/Interop/Native.cs	150	log	-	Window is minimized.			
+7800ca8278	NotificationMaster/Interop/Native.cs	154	log	-	Success: FFXIV brought to front.			
+912b6ea0a3	NotificationMaster/Interop/Native.cs	158	log	-	SetForegroundWindow: {0}			
+1225b0abc5	NotificationMaster/Interop/Native.cs	161	log	-	Success: FFXIV brought to front.			
+7a628d7965	NotificationMaster/Interop/Native.cs	166	log	-	Failed to bring FFXIV to front. Trying minimize + restore...			
+04669fad57	NotificationMaster/Interop/Native.cs	171	log	-	Success: FFXIV brought to front.			
+7ea0e56226	NotificationMaster/Interop/Native.cs	176	log	-	Failed to bring FFXIV to front.			
+2db3d5b689	NotificationMaster/Interop/Native.cs	182	log	-	Failed to find FFXIV, as funny as it may sound.			
+8d818a2153	NotificationMaster/Interop/Native.cs	191	internal-id	-	FFXIVGAME			window class name
+0cfd7c82e2	NotificationMaster/NotificationMaster.cs	35	preserve	-	AutoDuty.IsStopped			
+47abcba3e9	NotificationMaster/NotificationMaster.cs	37	preserve	-	NotificationMaster			
+a6537e6c94	NotificationMaster/NotificationMaster.cs	44	preserve	-	NotificationMaster			
+47a0c6c4f0	NotificationMaster/NotificationMaster.cs	70	translate	P0	You have installed NotificationMaster plugin. By default, it has no modules enabled. \n	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;plugin=插件#glossary	你已安裝 NotificationMaster 插件。預設不會啟用任何模組。\n	
+4b6b34d20b	NotificationMaster/NotificationMaster.cs	71	translate	P0	A settings window has been opened: please configure the plugin.	plugin=插件#glossary	已開啟設定視窗：請設定插件。	
+2862b03b35	NotificationMaster/NotificationMaster.cs	73	preserve	-	/pnotify			
+3b46893b54	NotificationMaster/NotificationMaster.cs	75	translate	P0	open/close configuration\n		開啟／關閉設定\n	
+5040ac3603	NotificationMaster/NotificationMaster.cs	76	translate	P0	/pnotify shutup|s [time in minutes] - pause plugin for specified amount of minutes or until restart if time is not specified\n	plugin=插件#glossary;!Not Specified=不設限#Addon:14376:0;!Not Specified=無指定#Addon:102679:0	/pnotify shutup|s [分鐘數] - 暫停插件指定的分鐘數；若未指定時間則暫停至重新啟動\n	
+e9deb3a475	NotificationMaster/NotificationMaster.cs	77	translate	P0	/pnotify resume|r - resume plugin operation	plugin=插件#glossary	/pnotify resume|r - 恢復插件運作	
+dfff0f70f9	NotificationMaster/NotificationMaster.cs	87	preserve	-				
+2a8530037f	NotificationMaster/NotificationMaster.cs	94	preserve	-	shutup			
+ffccb96ac9	NotificationMaster/NotificationMaster.cs	94	preserve	-	s			
+597f1a5afc	NotificationMaster/NotificationMaster.cs	99	translate	P0	Plugin paused until restart	plugin=插件#glossary	插件已暫停，直到重新啟動	
+a2e7fa78a8	NotificationMaster/NotificationMaster.cs	106	translate	P0	Plugin paused for {0} minutes	plugin=插件#glossary	插件已暫停 {0} 分鐘	
+b7900bd0ac	NotificationMaster/NotificationMaster.cs	110	translate	P0	Please enter amount of time in minutes		請輸入以分鐘為單位的時間	
+3439c27d25	NotificationMaster/NotificationMaster.cs	114	preserve	-	resume			
+a538eb3cdd	NotificationMaster/NotificationMaster.cs	114	preserve	-	r			
+0af0426b01	NotificationMaster/NotificationMaster.cs	117	translate	P0	Plugin operation resumed	plugin=插件#glossary	插件已恢復運作	
+3557131f9f	NotificationMaster/NotificationMaster.cs	121	translate	P0	Invanid command		無效的指令	
+4de198de34	NotificationMaster/NotificationMaster.cs	140	preserve	-	/pnotify			
+6f5225ab96	NotificationMaster/NotificationMaster.json	4	hardcoded	P0	Notifies you about various events while your game is minimized.		在遊戲最小化時通知你各種事件。	
+cfd6bb33a1	NotificationMaster/NotificationMaster.json	5	hardcoded	P0	Currently supports notifications: chat messages, approaching map flag, duty found, ending of cutscenes, gp restoration, error during logging in, mob has been pulled.	flag=旗標#glossary	目前支援的通知：聊天訊息、接近地圖旗標、已找到任務、過場動畫結束、GP 回復、登入時發生錯誤、魔物被開怪。	glossary: mob=魔物; glossary: pull=開怪; glossary: map flag=地圖旗標; glossary: cutscene=過場動畫
+4d5130fc6c	NotificationMaster/Notificators/ApproachingMapFlag.cs	28	log	-	{0}\n{1}			
+65652c90f4	NotificationMaster/Notificators/ApproachingMapFlag.cs	28	log	-				
+062bc88d89	NotificationMaster/Notificators/ApproachingMapFlag.cs	58	log	-	{0} Distance reached, notification fired			
+5f42bc3adf	NotificationMaster/Notificators/ApproachingMapFlag.cs	59	translate	P0	You have reached your destination!	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你已抵達目的地！	
+a40d9a585c	NotificationMaster/Notificators/ApproachingMapFlag.cs	72	log	-	{0} Crossed X line, notification fired			
+e699878d5a	NotificationMaster/Notificators/ApproachingMapFlag.cs	73	translate	P0	You have crossed your destination border (X)!	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你已越過目的地邊界（X）！	
+e1f16d19cf	NotificationMaster/Notificators/ApproachingMapFlag.cs	82	log	-	{0} Crossed Y line, notification fired			
+2e557b444e	NotificationMaster/Notificators/ApproachingMapFlag.cs	83	translate	P0	You have crossed your destination border (Y)!	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你已越過目的地邊界（Y）！	
+341b0f272c	NotificationMaster/Notificators/ApproachingMapFlag.cs	100	preserve	-				
+b9abc83837	NotificationMaster/Notificators/ApproachingMapFlag.cs	130	log	-	Enabling mapFlag module			
+1c4ff96224	NotificationMaster/Notificators/ApproachingMapFlag.cs	134	log	-	mapFlag module already enabled			
+7a3617e7db	NotificationMaster/Notificators/ApproachingMapFlag.cs	143	log	-	Disabling mapFlag module			
+af795bc016	NotificationMaster/Notificators/ApproachingMapFlag.cs	147	log	-	mapFlag module already disabled			
+5a30c7a754	NotificationMaster/Notificators/CfPop.cs	27	log	-	Cf pop 			
+95c7b8bb09	NotificationMaster/Notificators/CfPop.cs	28	parser	-	AutoDuty			
+a84b3b4627	NotificationMaster/Notificators/CfPop.cs	30	log	-	Notification is being suppressed			
+64272996a6	NotificationMaster/Notificators/CfPop.cs	57	parser	-				
+eba7340565	NotificationMaster/Notificators/CfPop.cs	57	translate	P0	Duty roulette	Duty Roulette=隨機任務#Addon:8605:0	隨機任務	
+b0706420a3	NotificationMaster/Notificators/CfPop.cs	65	translate	P0	Duty invitation expires in 15 seconds!	Duty=任務#Addon:2225:0;!Duty=副本任務專用#Addon:3770:0;!Duty=項目#Addon:15903:0;!Duty=任務輔助#MainCommand:43:5;!Duty=任務情報#MainCommandCategory:2:1	任務邀請將於 15 秒後過期！	
+44955c6d24	NotificationMaster/Notificators/CfPop.cs	65	translate	P0	Duty pop	Duty=任務#Addon:2225:0;!Duty=副本任務專用#Addon:3770:0;!Duty=項目#Addon:15903:0;!Duty=任務輔助#MainCommand:43:5;!Duty=任務情報#MainCommandCategory:2:1	任務配對成功	
+3267dd2b1a	NotificationMaster/Notificators/CfPop.cs	72	preserve	-	$N			
+399a035e95	NotificationMaster/Notificators/CfPop.cs	73	preserve	-	$T			
+5249135d53	NotificationMaster/Notificators/CfPop.cs	73	preserve	-	15			
+2c55309a78	NotificationMaster/Notificators/CfPop.cs	73	preserve	-	45			
+efad969182	NotificationMaster/Notificators/CfPop.cs	90	log	-	Enabling cfPop module			
+46d526ccec	NotificationMaster/Notificators/CfPop.cs	94	log	-	cfPop module already enabled			
+5e5f028525	NotificationMaster/Notificators/CfPop.cs	103	log	-	Disabling cfPop module			
+59736b1f0f	NotificationMaster/Notificators/CfPop.cs	107	log	-	cfPop module already disabled			
+fc9ba9fb61	NotificationMaster/Notificators/ChatMessage.cs	41	parser	-				
+46d59de609	NotificationMaster/Notificators/ChatMessage.cs	47	parser	-				
+e818b09054	NotificationMaster/Notificators/ChatMessage.cs	62	translate	P0	Message		訊息	
+5f2fbcafa0	NotificationMaster/Notificators/ChatMessage.cs	62	parser	-				
+66945dd367	NotificationMaster/Notificators/ChatMessage.cs	62	preserve	-				
+15995e271a	NotificationMaster/Notificators/ChatMessage.cs	62	translate	P0	 from {0}		，來自 {0}	
+ba7aaaec1f	NotificationMaster/Notificators/ChatMessage.cs	69	preserve	-	$S			
+a07996b566	NotificationMaster/Notificators/ChatMessage.cs	70	preserve	-	$M			
+9fce4f132d	NotificationMaster/Notificators/ChatMessage.cs	71	preserve	-	$T			
+5aafc122e1	NotificationMaster/Notificators/ChatMessage.cs	92	log	-	Enabling chat message module			
+14a8846af8	NotificationMaster/Notificators/ChatMessage.cs	96	log	-	chat message module already enabled			
+bc7807937d	NotificationMaster/Notificators/ChatMessage.cs	105	log	-	Disabling chat message module			
+5d3ade00cd	NotificationMaster/Notificators/ChatMessage.cs	109	log	-	chat message module already disabled			
+845d99fdc6	NotificationMaster/Notificators/ChatMessage.cs	118	translate	P1	Exact		完全符合	
+55e9012913	NotificationMaster/Notificators/ChatMessage.cs	118	translate	P1	Case insensitive		不區分大小寫	
+5a372e25bb	NotificationMaster/Notificators/ChatMessage.cs	118	translate	P1	Regexp		正規表示式	
+766df35703	NotificationMaster/Notificators/ChatMessage.cs	126	preserve	-				
+19ae330fe1	NotificationMaster/Notificators/ChatMessage.cs	127	preserve	-				
+194996b99e	NotificationMaster/Notificators/CutsceneEnded.cs	35	translate	P0	Cutscene ended	cutscene=過場動畫#glossary	過場動畫已結束	glossary: cutscene=過場動畫
+90f618ff27	NotificationMaster/Notificators/CutsceneEnded.cs	59	log	-	Enabling cutscene ended module			
+14ad92d189	NotificationMaster/Notificators/CutsceneEnded.cs	63	log	-	cutscene ended module already enabled			
+69c4a3d143	NotificationMaster/Notificators/CutsceneEnded.cs	72	log	-	Disabling cutscene ended module			
+54f8d79504	NotificationMaster/Notificators/CutsceneEnded.cs	76	log	-	cutscene ended module already disabled			
+47f40d2c50	NotificationMaster/Notificators/GpNotify.cs	16	preserve	-	/gp			
+986e04b132	NotificationMaster/Notificators/GpNotify.cs	23	preserve	-	/gp			
+f428a70781	NotificationMaster/Notificators/GpNotify.cs	25	translate	P0	open config\n/gp <number> → set trigger GP amount		開啟設定\n/gp <數值> → 設定觸發的 GP 數值	
+e2b7946b9d	NotificationMaster/Notificators/GpNotify.cs	31	preserve	-				
+db29f759ca	NotificationMaster/Notificators/GpNotify.cs	42	translate	P0	GP can't be negative		GP 不能為負數	
+509572fd7f	NotificationMaster/Notificators/GpNotify.cs	48	translate	P0	Trigger GP amount set to 		觸發的 GP 數值已設為 	
+cec31c5e93	NotificationMaster/Notificators/GpNotify.cs	53	translate	P0	Error: 		錯誤：	
+55b7da741c	NotificationMaster/Notificators/GpNotify.cs	90	translate	P0	 GP ready!		 GP 已就緒！	
+1424fe5e85	NotificationMaster/Notificators/GpNotify.cs	98	preserve	-	$G			
+57a06c3e36	NotificationMaster/Notificators/GpNotify.cs	127	log	-	Enabling GP notify			
+721d0ceabd	NotificationMaster/Notificators/GpNotify.cs	131	log	-	GP notify module already enabled			
+2656707792	NotificationMaster/Notificators/GpNotify.cs	140	log	-	Disabling GP notify			
+7e3bc69975	NotificationMaster/Notificators/GpNotify.cs	144	log	-	GP notify module already disabled			
+498a747b33	NotificationMaster/Notificators/LoginError.cs	25	internal-id	-	Dialogue			addon name
+d7b8e62df2	NotificationMaster/Notificators/LoginError.cs	40	translate	P0	Server connection error occurred!		發生伺服器連線錯誤！	
+3daedecc5c	NotificationMaster/Notificators/LoginError.cs	40	preserve	-				
+d7bc80eced	NotificationMaster/Notificators/LoginError.cs	75	log	-	Enabling loginError module			
+c53d15eea4	NotificationMaster/Notificators/LoginError.cs	79	log	-	loginError module already enabled			
+f819203386	NotificationMaster/Notificators/LoginError.cs	88	log	-	Disabling loginError module			
+cd5451585b	NotificationMaster/Notificators/LoginError.cs	92	log	-	loginError module already disabled			
+56799465f0	NotificationMaster/Notificators/MobPulled.cs	28	log	-	Territories added: {0}, world zones={1}			
+db9eaaf949	NotificationMaster/Notificators/MobPulled.cs	31	log	-	Config mob pulled territories count was 0, populating it with world zones			
+fb834917c9	NotificationMaster/Notificators/MobPulled.cs	49	log	-	Mob names hash table rebuilt, config entries={0}; hashes={1}			
+3017235c1b	NotificationMaster/Notificators/MobPulled.cs	49	preserve	-	,			
+6b28140bca	NotificationMaster/Notificators/MobPulled.cs	49	preserve	-	,			
+d132c12fa5	NotificationMaster/Notificators/MobPulled.cs	55	log	-	Cleared ignored mobs ids cache			
+be592616ea	NotificationMaster/Notificators/MobPulled.cs	61	log	-	MobPulledWatcher unregistered.			
+5b9bcae8f1	NotificationMaster/Notificators/MobPulled.cs	66	log	-	MobPulledWatcher registered, territory type={0}			
+adbe8bd1d8	NotificationMaster/Notificators/MobPulled.cs	70	log	-	MobPulledWatcher was not registered for this territory, territory type={0}			
+0522082007	NotificationMaster/Notificators/MobPulled.cs	93	log	-	Detected pulled mob: {0} with id={1}			
+2d2e0df83b	NotificationMaster/Notificators/MobPulled.cs	97	log	-	Notifying; app activated = {0}			
+e6496eb44e	NotificationMaster/Notificators/MobPulled.cs	105	translate	P0	{0} has been pulled!		{0} 已被開怪！	glossary: mob=魔物; glossary: pull=開怪
+66ef2d987e	NotificationMaster/Notificators/MobPulled.cs	105	preserve	-				
+30540921d4	NotificationMaster/Notificators/MobPulled.cs	112	preserve	-	$M			
+fd1d25f1f1	NotificationMaster/Notificators/MobPulled.cs	125	translate	P0	{0} has been pulled!		{0} 已被開怪！	glossary: mob=魔物; glossary: pull=開怪
+55db83a19e	NotificationMaster/Notificators/MobPulled.cs	134	translate	P0	{0} has been pulled!		{0} 已被開怪！	glossary: mob=魔物; glossary: pull=開怪
+7376bce9d1	NotificationMaster/Notificators/MobPulled.cs	159	log	-	Enabling mobPulled module			
+c47e288cbc	NotificationMaster/Notificators/MobPulled.cs	163	log	-	mobPulled module already enabled			
+ac7c603de4	NotificationMaster/Notificators/MobPulled.cs	172	log	-	Disabling mobPulled module			
+6dcc5b2df7	NotificationMaster/Notificators/MobPulled.cs	176	log	-	mobPulled module already disabled			
+5e82840475	NotificationMaster/Notificators/PartyFinder.cs	14	preserve	-	48 89 5C 24 ?? 48 89 74 24 ?? 48 89 7C 24 ?? 55 48 8D AC 24 ?? ?? ?? ?? 48 81 EC ?? ?? ?? ?? 48 8B 05 ?? ?? ?? ?? 48 33 C4 48 89 85 ?? ?? ?? ?? 33 F6 48 8D B9			
+b5ae926be0	NotificationMaster/Notificators/PartyFinder.cs	37	preserve	-	_PartyList			
+a72068614d	NotificationMaster/Notificators/PartyFinder.cs	48	translate	P0	Party disbanded.	!Party=組隊#Addon:176:0;Party=小隊#Addon:310:0;Disband=解散#Addon:12827:0	小隊已解散。	
+be348f161f	NotificationMaster/Notificators/PartyFinder.cs	62	translate	P0	A player has left the party.	Party=小隊#Addon:310:0;Player=玩家#Addon:973:0	有玩家離開了小隊。	
+151bc34312	NotificationMaster/Notificators/PartyFinder.cs	66	translate	P0	A player has joined the party.	Party=小隊#Addon:310:0;Player=玩家#Addon:973:0	有玩家加入了小隊。	
+80808d8ab8	NotificationMaster/Notificators/PartyFinder.cs	77	translate	P0	Party recruitment ended.	!Party=組隊#Addon:176:0;!Party=小隊#Addon:310:0	隊員招募已結束。	
+4cee8d6171	NotificationMaster/Notificators/PartyFinder.cs	81	translate	P0	Party recruitment ended. All places have been filled.	!Party=組隊#Addon:176:0;!Party=小隊#Addon:310:0	隊員招募已結束。所有空位皆已補滿。	
+f5fd3cb4af	NotificationMaster/Notificators/PartyFinder.cs	115	log	-	Enabling partyFinder module			
+3c3cd7edc1	NotificationMaster/Notificators/PartyFinder.cs	119	log	-	partyFinder module already enabled			
+e516c0d3af	NotificationMaster/Notificators/PartyFinder.cs	128	log	-	Disabling partyFinder module			
+117e8521a3	NotificationMaster/Notificators/PartyFinder.cs	132	log	-	partyFinder module already disabled			
+858310beb1	NotificationMaster/Static.cs	18	preserve	-				
+8ba30a570d	NotificationMaster/Static.cs	53	preserve	-				
+e8bda3a12f	NotificationMaster/Static.cs	77	preserve	-	\\b			
+fb4492791e	NotificationMaster/Static.cs	80	preserve	-	\\t			
+b8ba17e7fc	NotificationMaster/Static.cs	83	preserve	-	\\n			
+00d9bd5ce3	NotificationMaster/Static.cs	86	preserve	-	\\f			
+772b74aad8	NotificationMaster/Static.cs	89	preserve	-	\\r			
+6b092934de	NotificationMaster/Static.cs	94	preserve	-	000			
+f8b29a4b4f	NotificationMaster/Static.cs	94	preserve	-	X			
+4f73ffd7d6	NotificationMaster/Static.cs	95	preserve	-	\\u			
+b3d3446c55	NotificationMaster/Static.cs	126	preserve	-	{0}			
+0d2226b03e	NotificationMaster/ThreadUpdateActivatedState.cs	13	log	-	ThreadUpdateActivatedState started			
+b423ff15d4	NotificationMaster/ThreadUpdateActivatedState.cs	23	log	-	ThreadUpdateActivatedState: application just got activated			
+acc38ec57b	NotificationMaster/ThreadUpdateActivatedState.cs	31	log	-	ThreadUpdateActivatedState: application just got deactivated			
+397ded99b3	NotificationMaster/ThreadUpdateActivatedState.cs	37	log	-	\n			
+51e410d8bd	NotificationMaster/ThreadUpdateActivatedState.cs	37	log	-				
+5d8dc3ba79	NotificationMaster/ThreadUpdateActivatedState.cs	41	log	-	ThreadUpdateActivatedState finished			
+4b3b83e00e	NotificationMaster/TrayIconManager.cs	14	preserve	-	System.Drawing.Common			
+f6d332ab59	NotificationMaster/TrayIconManager.cs	14	preserve	-	System.Drawing.Icon			
+975179642c	NotificationMaster/TrayIconManager.cs	15	preserve	-	nmaster.ico			
+9fab2dc0f9	NotificationMaster/TrayIconManager.cs	17	preserve	-	System.Windows.Forms			
+4bd308045b	NotificationMaster/TrayIconManager.cs	17	preserve	-	System.Windows.Forms.NotifyIcon			
+656fa5c3c5	NotificationMaster/TrayIconManager.cs	19	internal-id	-	Icon			reflection member name
+caf14d5e0d	NotificationMaster/TrayIconManager.cs	20	internal-id	-	Text			reflection member name
+ded039adec	NotificationMaster/TrayIconManager.cs	20	preserve	-	FFXIV - NotificationMaster			tray icon tooltip: game and plugin name
+df3f628340	NotificationMaster/TrayIconManager.cs	21	internal-id	-	Visible			reflection member name
+da1b5f0a01	NotificationMaster/TrayIconManager.cs	35	internal-id	-	Visible			reflection member name
+8cbd11bd72	NotificationMaster/TrayIconManager.cs	36	internal-id	-	Dispose			reflection member name
+45536ff911	NotificationMaster/TrayIconManager.cs	41	preserve	-				
+8120e26232	NotificationMaster/TrayIconManager.cs	43	log	-	Preparing to show toast notification: title={0}, str={1}			
+98db8f5cbd	NotificationMaster/TrayIconManager.cs	46	log	-	Disposing old HideIconTask			
+99f588c156	NotificationMaster/TrayIconManager.cs	49	internal-id	-	Visible			reflection member name
+d448143093	NotificationMaster/TrayIconManager.cs	51	log	-	Creating new icon			
+5315463b6c	NotificationMaster/TrayIconManager.cs	56	log	-	HideIconTask: calling DestroyIcon			
+aee44788db	NotificationMaster/TrayIconManager.cs	59	log	-	Icon is visible: {0}			
+8b9b06138d	NotificationMaster/TrayIconManager.cs	59	internal-id	-	Visible			reflection member name
+f1f6a1ddab	NotificationMaster/TrayIconManager.cs	60	preserve	-	System.Windows.Forms			
+c57b002c8e	NotificationMaster/TrayIconManager.cs	60	preserve	-	System.Windows.Forms.ToolTipIcon			
+cbe58a077c	NotificationMaster/TrayIconManager.cs	62	preserve	-	ShowBalloonTip			

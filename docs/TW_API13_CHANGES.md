@@ -11,7 +11,7 @@
 
 ## Changes
 
-None. The branch is the upstream base unchanged, plus this record and `AGENTS.md`.
+- Traditional Chinese (Taiwan) interface localization: added `NotificationMaster/Loc.cs` (`#nullable enable`, since the project leaves nullable off; `Loc.Init` in the `NotificationMaster` constructor after `ECommonsMain.Init`, `Loc.Dispose` at the end of `Dispose`), embedded `NotificationMaster/Localization/zh-TW.json` (152 catalog entries) in `NotificationMaster.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and wrapped player-facing strings with `Loc.T`/`Loc.F` in `Audio/AudioPlayer.cs`, `Audio/AudioSelector.cs`, `Gui/ConfigGui.cs`, `Gui/HttpMaster.cs`, `Gui/SoundSettingsGui.cs`, every `Gui/Notificators/*Gui.cs`, `HttpMaster.cs`, `NotificationMaster.cs` (including the `/pnotify` help message), and the notifications in `Notificators/ApproachingMapFlag.cs`, `CfPop.cs`, `ChatMessage.cs`, `CutsceneEnded.cs`, `GpNotify.cs` (including the `/gp` help message), `LoginError.cs`, `MobPulled.cs` and `PartyFinder.cs`. The catalog applies only while Dalamud's `UiLanguage` is `tw`; any other language shows the English text. The `Duty roulette` fallback duty name also fills the `$N` HTTP placeholder, so it is sent translated under `tw`. Hard-coded: `Description` and `Punchline` in `NotificationMaster.json`. Not translated: command tokens, HTTP methods and content types, the NUL-separated file dialog filter, and the tray icon tooltip.
 
 ## Build and package
 
@@ -51,6 +51,7 @@ Pending in the Taiwan client:
 - GP restoration notification, including the potion cooldown check through `ActionManager`.
 - Login error notification on the `Dialogue` addon, map flag approach, and cutscene end.
 - Signatures inside the bundled `ECommons.dll` are not scanned. The plugin initializes ECommons with `Module.DalamudReflector` only, and the reference fork runs in game with the same `ECommons` 3.0.0.18-api13.
+- Localization: with Dalamud's language set to `tw`, open `/pnotify` and check every tab of the settings window, the pause banner after `/pnotify s 1`, the `/pnotify` and `/gp` chat replies, and the tray, chat and toast notifications in Traditional Chinese; then switch Dalamud to English and check the same texts revert to English.
 
 ## Rebase policy
 

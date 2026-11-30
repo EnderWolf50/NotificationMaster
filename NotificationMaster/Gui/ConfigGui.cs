@@ -24,11 +24,11 @@ internal partial class ConfigGui : IDisposable
         if(p.PauseUntil > Environment.TickCount64)
         {
             ImGuiHelpers.ForceNextWindowMainViewport();
-            var sb = new StringBuilder("NotificationMaster is paused");
+            var sb = new StringBuilder(Loc.T("NotificationMaster is paused"));
             if(p.PauseUntil != long.MaxValue)
             {
                 var ts = TimeSpan.FromMilliseconds(p.PauseUntil - Environment.TickCount64);
-                sb.Append($" for {(ts.Days * 60 + ts.Hours):D2}:{ts.Minutes:D2}:{ts.Seconds:D2}");
+                sb.Append(Loc.F(" for {0:D2}:{1:D2}:{2:D2}", (ts.Days * 60 + ts.Hours), ts.Minutes, ts.Seconds));
             }
             var text = sb.ToString();
             var dims = ImGui.CalcTextSize(text);
@@ -46,24 +46,24 @@ internal partial class ConfigGui : IDisposable
         {
 
             ImGui.PushStyleVar(ImGuiStyleVar.WindowMinSize, new Vector2(650f, 200f));
-            if(ImGui.Begin("NotificationMaster configuration", ref open))
+            if(ImGui.Begin(Loc.T("NotificationMaster configuration"), ref open))
             {
                 if(p.fileSelector.IsSelecting())
                 {
-                    ImGui.Text("Awaiting file selection...");
+                    ImGui.Text(Loc.T("Awaiting file selection..."));
                 }
                 else
                 {
                     PatreonBanner.DrawRight();
                     ImGui.BeginTabBar("##NMtabs");
-                    DrawTab("GP replenish", DrawGpNotify, p.cfg.gp_Enable);
-                    DrawTab("Cutscene ending", DrawCutsceneConfig, p.cfg.cutscene_Enable);
-                    DrawTab("Chat message", DrawChatMessageGui, p.cfg.chatMessage_Enable);
-                    DrawTab("Duty pop", DrawCfPopConfig, p.cfg.cfPop_Enable);
-                    DrawTab("Connection error", DrawLoginErrorConfig, p.cfg.loginError_Enable);
-                    DrawTab("Approaching map flag", DrawMapFlagConfig, p.cfg.mapFlag_Enable);
-                    DrawTab("Mob pulled", DrawMobPulledConfig, p.cfg.mobPulled_Enable);
-                    DrawTab("PartyFinder", DrawPartyFinderConfig, p.cfg.partyFinder_Enable);
+                    DrawTab(Loc.T("GP replenish"), DrawGpNotify, p.cfg.gp_Enable);
+                    DrawTab(Loc.T("Cutscene ending"), DrawCutsceneConfig, p.cfg.cutscene_Enable);
+                    DrawTab(Loc.T("Chat message"), DrawChatMessageGui, p.cfg.chatMessage_Enable);
+                    DrawTab(Loc.T("Duty pop"), DrawCfPopConfig, p.cfg.cfPop_Enable);
+                    DrawTab(Loc.T("Connection error"), DrawLoginErrorConfig, p.cfg.loginError_Enable);
+                    DrawTab(Loc.T("Approaching map flag"), DrawMapFlagConfig, p.cfg.mapFlag_Enable);
+                    DrawTab(Loc.T("Mob pulled"), DrawMobPulledConfig, p.cfg.mobPulled_Enable);
+                    DrawTab(Loc.T("PartyFinder"), DrawPartyFinderConfig, p.cfg.partyFinder_Enable);
                     PatreonBanner.RightTransparentTab();
                     ImGui.EndTabBar();
                 }
@@ -72,7 +72,7 @@ internal partial class ConfigGui : IDisposable
             if(!open)
             {
                 p.cfg.Save();
-                Notify.Success("Configuration saved");
+                Notify.Success(Loc.T("Configuration saved"));
             }
             ImGui.PopStyleVar();
         }
@@ -104,7 +104,7 @@ internal partial class ConfigGui : IDisposable
     {
         if(display)
         {
-            ImGui.TextColored(ImGuiColors.DalamudRed, "Unfortunately bringing FFXIV to foreground isn't very reliable function.\nIf it fails to work for you - not much can be done.");
+            ImGui.TextColored(ImGuiColors.DalamudRed, Loc.T("Unfortunately bringing FFXIV to foreground isn't very reliable function.\nIf it fails to work for you - not much can be done."));
         }
     }
 }

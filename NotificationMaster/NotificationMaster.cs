@@ -40,6 +40,7 @@ public class NotificationMaster : IDalamudPlugin
     {
         P = this;
         ECommonsMain.Init(pluginInterface, this, Module.DalamudReflector);
+        Loc.Init(pluginInterface);
         EzConfig.PluginConfigDirectoryOverride = "NotificationMaster";
         new TickScheduler(() =>
         {
@@ -66,14 +67,14 @@ public class NotificationMaster : IDalamudPlugin
             {
                 configGui.open = true;
                 Notify.Warning(
-                    "You have installed NotificationMaster plugin. By default, it has no modules enabled. \n" +
-                    "A settings window has been opened: please configure the plugin.");
+                    Loc.T("You have installed NotificationMaster plugin. By default, it has no modules enabled. \n") +
+                    Loc.T("A settings window has been opened: please configure the plugin."));
             }
             Svc.Commands.AddHandler("/pnotify", new CommandInfo(OnCommand)
             {
-                HelpMessage = "open/close configuration\n" +
-                "/pnotify shutup|s [time in minutes] - pause plugin for specified amount of minutes or until restart if time is not specified\n" +
-                "/pnotify resume|r - resume plugin operation"
+                HelpMessage = Loc.T("open/close configuration\n") +
+                Loc.T("/pnotify shutup|s [time in minutes] - pause plugin for specified amount of minutes or until restart if time is not specified\n") +
+                Loc.T("/pnotify resume|r - resume plugin operation")
             });
             IPC = new();
             NotificationMasterApi = new(Svc.PluginInterface);
@@ -95,29 +96,29 @@ public class NotificationMaster : IDalamudPlugin
                 if(args.Length == 1)
                 {
                     PauseUntil = long.MaxValue;
-                    Notify.Success("Plugin paused until restart");
+                    Notify.Success(Loc.T("Plugin paused until restart"));
                 }
                 else
                 {
                     if(uint.TryParse(args[1], out var minutes))
                     {
                         PauseUntil = Environment.TickCount64 + minutes * 60 * 1000;
-                        Notify.Success($"Plugin paused for {minutes} minutes");
+                        Notify.Success(Loc.F("Plugin paused for {0} minutes", minutes));
                     }
                     else
                     {
-                        Notify.Error("Please enter amount of time in minutes");
+                        Notify.Error(Loc.T("Please enter amount of time in minutes"));
                     }
                 }
             }
             else if(args[0].Equals("resume", StringComparison.OrdinalIgnoreCase) || args[0].Equals("r", StringComparison.OrdinalIgnoreCase))
             {
                 PauseUntil = 0;
-                Notify.Success("Plugin operation resumed");
+                Notify.Success(Loc.T("Plugin operation resumed"));
             }
             else
             {
-                Notify.Error("Invanid command");
+                Notify.Error(Loc.T("Invanid command"));
             }
         }
     }
@@ -140,6 +141,7 @@ public class NotificationMaster : IDalamudPlugin
         GenericHelpers.Safe(() => IPC.Dispose());
         IsDisposed = true;
         ECommonsMain.Dispose();
+        Loc.Dispose();
         P = null;
     }
 }

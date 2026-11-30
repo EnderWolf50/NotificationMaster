@@ -46,7 +46,7 @@ internal class AudioSelector
                     ofn.maxFileTitle = ofn.fileTitle.Length;
 
                     ofn.initialDir = TryGetFolderFromPath(settings.SoundPath);
-                    ofn.title = "Select a sound file";
+                    ofn.title = Loc.T("Select a sound file");
 
                     PluginLog.Information("Preparing to call winapi");
                     if(Native.GetOpenFileName(ofn))
@@ -63,7 +63,7 @@ internal class AudioSelector
                     PluginLog.Error(e.Message + "\n" + e.StackTrace ?? "");
                     new TickScheduler(delegate
                     {
-                        Notify.Error($"Error: {e.Message}");
+                        Notify.Error(Loc.F("Error: {0}", e.Message));
                     });
                 }
                 SelectorSemaphore.Release();
@@ -72,7 +72,7 @@ internal class AudioSelector
         }
         else
         {
-            Notify.Error("Failed to open file dialog");
+            Notify.Error(Loc.T("Failed to open file dialog"));
         }
     }
 

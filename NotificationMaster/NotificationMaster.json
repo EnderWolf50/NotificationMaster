@@ -1,8 +1,8 @@
 ﻿{
   "Name": "NotificationMaster",
   "Author": "NightmareXIV",
-  "Description": "Notifies you about various events while your game is minimized.",
-  "Punchline": "Currently supports notifications: chat messages, approaching map flag, duty found, ending of cutscenes, gp restoration, error during logging in, mob has been pulled.",
+  "Description": "在遊戲最小化時通知你各種事件。",
+  "Punchline": "目前支援的通知：聊天訊息、接近地圖旗標、已找到任務、過場動畫結束、GP 回復、登入時發生錯誤、魔物被開怪。",
   "RepoUrl": "https://github.com/NightmareXIV/NotificationMaster",
     "Tags": [
         "notification"

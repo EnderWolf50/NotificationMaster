@@ -107,7 +107,7 @@ internal class AudioPlayer : IDisposable
                         new TickScheduler(delegate
                         {
                             Notify.Error(
-                                $"Error during playing audio file:\n{e.Message}");
+                                Loc.F("Error during playing audio file:\n{0}", e.Message));
                         });
                     }
                     PluginLog.Debug($"Stopping playing {audio.path}");

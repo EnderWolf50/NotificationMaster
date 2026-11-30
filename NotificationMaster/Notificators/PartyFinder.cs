@@ -45,7 +45,7 @@ internal unsafe class PartyFinder : IDisposable
 
         if(oldCount > 1 && memberCount == 1)
         {
-            Notify("Party disbanded.");
+            Notify(Loc.T("Party disbanded."));
             return;
         }
 
@@ -59,11 +59,11 @@ internal unsafe class PartyFinder : IDisposable
         {
             if(oldCount > memberCount)
             {
-                Notify("A player has left the party.");
+                Notify(Loc.T("A player has left the party."));
             }
             else
             {
-                Notify("A player has joined the party.");
+                Notify(Loc.T("A player has joined the party."));
             }
         }
     }
@@ -74,11 +74,11 @@ internal unsafe class PartyFinder : IDisposable
 
         if(p.cfg.partyFinder_Delisted && (id == 981 || id == 982 || id == 985 || id == 986 || id == 7448))
         {
-            Notify("Party recruitment ended.");
+            Notify(Loc.T("Party recruitment ended."));
         }
         else if(id == 983 || id == 984 || id == 7451 || id == 7452)
         {
-            Notify("Party recruitment ended. All places have been filled.");
+            Notify(Loc.T("Party recruitment ended. All places have been filled."));
         }
     }
 

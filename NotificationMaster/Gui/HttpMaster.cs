@@ -8,10 +8,10 @@ internal partial class ConfigGui
     {
         ImGui.Checkbox("##PerformRequests", ref enable);
         ImGui.SameLine();
-        if(ImGui.CollapsingHeader("Perform following HTTP requests:"))
+        if(ImGui.CollapsingHeader(Loc.T("Perform following HTTP requests:")))
         {
-            ImGui.TextUnformatted("You may use following placeholders:\n" + placeholders);
-            if(ImGui.Button("-  Add  -"))
+            ImGui.TextUnformatted(Loc.T("You may use following placeholders:\n") + placeholders);
+            if(ImGui.Button(Loc.T("-  Add  -")))
             {
                 l.Add(new HttpRequestElement());
             }
@@ -20,20 +20,20 @@ internal partial class ConfigGui
             foreach(var e in l)
             {
                 i++;
-                if(ImGui.Button("Delete##" + i) && ImGui.GetIO().KeyCtrl)
+                if(ImGui.Button(Loc.T("Delete##") + i) && ImGui.GetIO().KeyCtrl)
                 {
                     toDelete = i - 1;
                 }
-                if(ImGui.IsItemHovered()) ImGui.SetTooltip("Hold CTRL + click to delete");
+                if(ImGui.IsItemHovered()) ImGui.SetTooltip(Loc.T("Hold CTRL + click to delete"));
                 ImGui.SameLine();
-                ImGui.Text("URL:");
+                ImGui.Text(Loc.T("URL:"));
                 ImGui.SameLine();
                 ImGui.SetNextItemWidth(100f);
                 ImGui.Combo("##type" + i, ref e.type, HttpTypes, HttpTypes.Length);
                 ImGui.SameLine();
                 ImGui.SetNextItemWidth(ImGui.GetContentRegionAvail().X);
                 ImGui.InputText("##url" + i, ref e.URI, 100000);
-                ImGui.Text("Content:");
+                ImGui.Text(Loc.T("Content:"));
                 ImGui.InputTextMultiline("##MultilineContent" + i, ref e.Content, 1000000, new Vector2(ImGui.GetContentRegionAvail().X, Math.Min((e.Content.Split('\n').Length + 1) * ImGui.CalcTextSize("AAAAAAAA").Y, 300f)));
                 ImGui.Separator();
             }
