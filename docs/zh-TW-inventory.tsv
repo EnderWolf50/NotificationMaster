@@ -131,12 +131,11 @@ f007c49645	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	46	translate	P1
 f4f1703f80	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	58	internal-id	-				
 4f22f5e61b	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	58	translate	P1	Any		任何	
 04ff0d9044	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	58	translate	P1	{0} types		{0} 種類型	
-e2718ca36e	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	66	internal-id	-				
-71b42e02fe	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	77	internal-id	-				
+e2718ca36e	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	77	internal-id	-				
 da29416616	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	79	translate	P1	Add custom type		新增自訂類型	
-433dc83ee8	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	88	internal-id	-				
-11de047291	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	91	internal-id	-				
-73f8cacd73	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	94	internal-id	-				
+71b42e02fe	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	88	internal-id	-				
+433dc83ee8	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	91	internal-id	-				
+11de047291	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	94	internal-id	-				
 6aa95cfcbb	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	96	preserve	-	[X]			
 5c65f19d8d	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	102	translate	P1	Exceptions:		例外：	
 b8bc9eb4a1	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	104	translate	P1	No flashing		不閃爍	
@@ -150,7 +149,7 @@ cc145d0d48	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	127	translate	P
 b3698b27e2	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	136	translate	P1	Sender		發送者	
 d45e5d029d	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	138	translate	P1	Message		訊息	
 1fc2e443ae	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	147	preserve	-	{0}/{1}			
-28c385f86e	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	157	internal-id	-				
+73f8cacd73	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	157	internal-id	-				
 5812d29ebe	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	173	translate	P1	Error		錯誤	
 e4d57b88fa	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	183	translate	P1	None		無	XivChatType display name
 7fbfd4acaa	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	184	translate	P1	Debug		除錯	XivChatType display name
