@@ -15,6 +15,7 @@
 - Traditional Chinese, gap round: the Chat Message tab's chat-type combo drew `XivChatType` enum names; `Gui/Notificators/ChatMessageGui.cs` now maps each member to a `Loc.T` literal (the English text is the enum name as before) and keeps each checkbox ID stable with `###<type>`. Channel names come from the Taiwan chat log filter rows (Addon 1907-1933, 4398, 4500-4508, 8389-8396, 10902).
 - Traditional Chinese, review fixes: the chat-type checkboxes in `Gui/Notificators/ChatMessageGui.cs` have upstream's IDs again (the enum name, no `###<type>` suffix); `ChatTypeName` returns `Loc.Label`, so the English is unchanged and under `tw` the ID stays the enum name.
 - Traditional Chinese kept-English decisions (2026-12-01): localized the Windows sound-file dialog filter labels `Media foundation formats` (`音訊格式`) and `All files` (`所有檔案`) in `Audio/AudioSelector.cs` via `Loc.T` while preserving the NUL-separated filter format and English fallback.
+- Translation breakage fix: on a duty roulette pop, `$N` of the user's HTTP requests gets upstream's English `Duty roulette` again (`Notificators/CfPop.cs`); only the tray toast shows the translation 隨機任務.
 
 ## Build and package
 
@@ -58,6 +59,7 @@ Pending in the Taiwan client:
 - Localization: with Dalamud's language set to `tw`, open `/pnotify` and check every tab of the settings window, the pause banner after `/pnotify s 1`, the `/pnotify` and `/gp` chat replies, and the tray, chat and toast notifications in Traditional Chinese; then switch Dalamud to English and check the same texts revert to English.
 - Chat Message tab after the review fixes: in English the combo and checkboxes read the enum names exactly as upstream and ticked types survive; under `tw` they read 說話, 小隊 and the rest, and ticking still works after switching the language back and forth.
 - Kept-English decisions: with Dalamud's language `tw`, open the sound-file picker and verify the file-type dropdown shows `音訊格式` and `所有檔案` and still filters audio files; switch to English and verify `Media foundation formats` and `All files` return.
+- Duty roulette after the breakage fix: with Dalamud language `tw` and an HTTP request whose body or URL contains `$N`, queue a duty roulette and let it pop: the toast reads 隨機任務 and the request receives `Duty roulette`; a specific duty sends its game name, as before.
 
 ## Rebase policy
 

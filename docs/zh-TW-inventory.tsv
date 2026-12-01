@@ -357,18 +357,20 @@ af795bc016	NotificationMaster/Notificators/ApproachingMapFlag.cs	147	log	-	mapFl
 5a30c7a754	NotificationMaster/Notificators/CfPop.cs	27	log	-	Cf pop 			
 95c7b8bb09	NotificationMaster/Notificators/CfPop.cs	28	parser	-	AutoDuty			
 a84b3b4627	NotificationMaster/Notificators/CfPop.cs	30	log	-	Notification is being suppressed			
-64272996a6	NotificationMaster/Notificators/CfPop.cs	57	parser	-				
-eba7340565	NotificationMaster/Notificators/CfPop.cs	57	translate	P0	Duty roulette	Duty Roulette=隨機任務#Addon:8605:0	隨機任務	
-b0706420a3	NotificationMaster/Notificators/CfPop.cs	65	translate	P0	Duty invitation expires in 15 seconds!	Duty=任務#Addon:2225:0;!Duty=副本任務專用#Addon:3770:0;!Duty=項目#Addon:15903:0;!Duty=任務輔助#MainCommand:43:5;!Duty=任務情報#MainCommandCategory:2:1	任務邀請將於 15 秒後過期！	
-44955c6d24	NotificationMaster/Notificators/CfPop.cs	65	translate	P0	Duty pop	Duty=任務#Addon:2225:0;!Duty=副本任務專用#Addon:3770:0;!Duty=項目#Addon:15903:0;!Duty=任務輔助#MainCommand:43:5;!Duty=任務情報#MainCommandCategory:2:1	任務配對成功	
-3267dd2b1a	NotificationMaster/Notificators/CfPop.cs	72	preserve	-	$N			
-399a035e95	NotificationMaster/Notificators/CfPop.cs	73	preserve	-	$T			
-5249135d53	NotificationMaster/Notificators/CfPop.cs	73	preserve	-	15			
-2c55309a78	NotificationMaster/Notificators/CfPop.cs	73	preserve	-	45			
-efad969182	NotificationMaster/Notificators/CfPop.cs	90	log	-	Enabling cfPop module			
-46d526ccec	NotificationMaster/Notificators/CfPop.cs	94	log	-	cfPop module already enabled			
-5e5f028525	NotificationMaster/Notificators/CfPop.cs	103	log	-	Disabling cfPop module			
-59736b1f0f	NotificationMaster/Notificators/CfPop.cs	107	log	-	cfPop module already disabled			
+64272996a6	NotificationMaster/Notificators/CfPop.cs	58	parser	-				
+eba7340565	NotificationMaster/Notificators/CfPop.cs	58	translate	P0	Duty roulette	Duty Roulette=隨機任務#Addon:8605:0	隨機任務	
+66e92c6955	NotificationMaster/Notificators/CfPop.cs	59	parser	-				
+8c879e4a1c	NotificationMaster/Notificators/CfPop.cs	59	external-schema	-	Duty roulette			breakage item 19: substituted into $N of the user's HTTP requests, stays upstream's English; the toast shows the translation (CfPop.cs:58)
+b0706420a3	NotificationMaster/Notificators/CfPop.cs	67	translate	P0	Duty invitation expires in 15 seconds!	Duty=任務#Addon:2225:0;!Duty=副本任務專用#Addon:3770:0;!Duty=項目#Addon:15903:0;!Duty=任務輔助#MainCommand:43:5;!Duty=任務情報#MainCommandCategory:2:1	任務邀請將於 15 秒後過期！	
+44955c6d24	NotificationMaster/Notificators/CfPop.cs	67	translate	P0	Duty pop	Duty=任務#Addon:2225:0;!Duty=副本任務專用#Addon:3770:0;!Duty=項目#Addon:15903:0;!Duty=任務輔助#MainCommand:43:5;!Duty=任務情報#MainCommandCategory:2:1	任務配對成功	
+3267dd2b1a	NotificationMaster/Notificators/CfPop.cs	74	preserve	-	$N			
+399a035e95	NotificationMaster/Notificators/CfPop.cs	75	preserve	-	$T			
+5249135d53	NotificationMaster/Notificators/CfPop.cs	75	preserve	-	15			
+2c55309a78	NotificationMaster/Notificators/CfPop.cs	75	preserve	-	45			
+efad969182	NotificationMaster/Notificators/CfPop.cs	92	log	-	Enabling cfPop module			
+46d526ccec	NotificationMaster/Notificators/CfPop.cs	96	log	-	cfPop module already enabled			
+5e5f028525	NotificationMaster/Notificators/CfPop.cs	105	log	-	Disabling cfPop module			
+59736b1f0f	NotificationMaster/Notificators/CfPop.cs	109	log	-	cfPop module already disabled			
 fc9ba9fb61	NotificationMaster/Notificators/ChatMessage.cs	41	parser	-				
 46d59de609	NotificationMaster/Notificators/ChatMessage.cs	47	parser	-				
 e818b09054	NotificationMaster/Notificators/ChatMessage.cs	62	translate	P0	Message		訊息	
