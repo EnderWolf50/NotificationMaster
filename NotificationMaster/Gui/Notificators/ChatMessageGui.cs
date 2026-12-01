@@ -55,7 +55,7 @@ internal partial class ConfigGui
                     var elem = p.cfg.chatMessage_Elements[i];
                     ImGui.Columns(5);
                     ImGui.SetNextItemWidth(ImGui.GetContentRegionAvail().X);
-                    if(ImGui.BeginCombo("##fselect" + i, elem.ChatTypes.Count == 0 ? Loc.T("Any") : elem.ChatTypes.Count == 1 ? ((XivChatType)elem.ChatTypes.First()).ToString() : Loc.F("{0} types", elem.ChatTypes.Count)))
+                    if(ImGui.BeginCombo("##fselect" + i, elem.ChatTypes.Count == 0 ? Loc.T("Any") : elem.ChatTypes.Count == 1 ? ChatTypeName(elem.ChatTypes.First()) : Loc.F("{0} types", elem.ChatTypes.Count)))
                     {
                         var customElements = new HashSet<ushort>(elem.ChatTypes);
                         customElements.RemoveWhere(p => Enum.GetValues<XivChatType>().ToHashSet().Contains((XivChatType)p));
@@ -63,7 +63,7 @@ internal partial class ConfigGui
                         foreach(var e in elemenets)
                         {
                             var selected = elem.ChatTypes.Contains(e);
-                            ImGui.Checkbox(((XivChatType)e).ToString(), ref selected);
+                            ImGui.Checkbox(ChatTypeName(e) + "###" + e, ref selected);
                             if(selected)
                             {
                                 elem.ChatTypes.Add(e);
@@ -176,4 +176,51 @@ internal partial class ConfigGui
             }
         }
     }
+
+    // Display name of a chat type; the enum name stays the English text.
+    private static string ChatTypeName(ushort type) => (XivChatType)type switch
+    {
+        XivChatType.None => Loc.T("None"),
+        XivChatType.Debug => Loc.T("Debug"),
+        XivChatType.Urgent => Loc.T("Urgent"),
+        XivChatType.Notice => Loc.T("Notice"),
+        XivChatType.Say => Loc.T("Say"),
+        XivChatType.Shout => Loc.T("Shout"),
+        XivChatType.TellOutgoing => Loc.T("TellOutgoing"),
+        XivChatType.TellIncoming => Loc.T("TellIncoming"),
+        XivChatType.Party => Loc.T("Party"),
+        XivChatType.Alliance => Loc.T("Alliance"),
+        XivChatType.Ls1 => Loc.T("Ls1"),
+        XivChatType.Ls2 => Loc.T("Ls2"),
+        XivChatType.Ls3 => Loc.T("Ls3"),
+        XivChatType.Ls4 => Loc.T("Ls4"),
+        XivChatType.Ls5 => Loc.T("Ls5"),
+        XivChatType.Ls6 => Loc.T("Ls6"),
+        XivChatType.Ls7 => Loc.T("Ls7"),
+        XivChatType.Ls8 => Loc.T("Ls8"),
+        XivChatType.FreeCompany => Loc.T("FreeCompany"),
+        XivChatType.NoviceNetwork => Loc.T("NoviceNetwork"),
+        XivChatType.CustomEmote => Loc.T("CustomEmote"),
+        XivChatType.StandardEmote => Loc.T("StandardEmote"),
+        XivChatType.Yell => Loc.T("Yell"),
+        XivChatType.CrossParty => Loc.T("CrossParty"),
+        XivChatType.PvPTeam => Loc.T("PvPTeam"),
+        XivChatType.CrossLinkShell1 => Loc.T("CrossLinkShell1"),
+        XivChatType.Echo => Loc.T("Echo"),
+        XivChatType.SystemError => Loc.T("SystemError"),
+        XivChatType.SystemMessage => Loc.T("SystemMessage"),
+        XivChatType.GatheringSystemMessage => Loc.T("GatheringSystemMessage"),
+        XivChatType.ErrorMessage => Loc.T("ErrorMessage"),
+        XivChatType.NPCDialogue => Loc.T("NPCDialogue"),
+        XivChatType.NPCDialogueAnnouncements => Loc.T("NPCDialogueAnnouncements"),
+        XivChatType.RetainerSale => Loc.T("RetainerSale"),
+        XivChatType.CrossLinkShell2 => Loc.T("CrossLinkShell2"),
+        XivChatType.CrossLinkShell3 => Loc.T("CrossLinkShell3"),
+        XivChatType.CrossLinkShell4 => Loc.T("CrossLinkShell4"),
+        XivChatType.CrossLinkShell5 => Loc.T("CrossLinkShell5"),
+        XivChatType.CrossLinkShell6 => Loc.T("CrossLinkShell6"),
+        XivChatType.CrossLinkShell7 => Loc.T("CrossLinkShell7"),
+        XivChatType.CrossLinkShell8 => Loc.T("CrossLinkShell8"),
+        _ => ((XivChatType)type).ToString(),
+    };
 }

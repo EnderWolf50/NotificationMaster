@@ -131,11 +131,12 @@ f007c49645	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	46	translate	P1
 f4f1703f80	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	58	internal-id	-				
 4f22f5e61b	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	58	translate	P1	Any		任何	
 04ff0d9044	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	58	translate	P1	{0} types		{0} 種類型	
-e2718ca36e	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	77	internal-id	-				
+e2718ca36e	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	66	internal-id	-				
+71b42e02fe	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	77	internal-id	-				
 da29416616	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	79	translate	P1	Add custom type		新增自訂類型	
-71b42e02fe	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	88	internal-id	-				
-433dc83ee8	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	91	internal-id	-				
-11de047291	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	94	internal-id	-				
+433dc83ee8	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	88	internal-id	-				
+11de047291	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	91	internal-id	-				
+73f8cacd73	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	94	internal-id	-				
 6aa95cfcbb	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	96	preserve	-	[X]			
 5c65f19d8d	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	102	translate	P1	Exceptions:		例外：	
 b8bc9eb4a1	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	104	translate	P1	No flashing		不閃爍	
@@ -149,8 +150,49 @@ cc145d0d48	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	127	translate	P
 b3698b27e2	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	136	translate	P1	Sender		發送者	
 d45e5d029d	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	138	translate	P1	Message		訊息	
 1fc2e443ae	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	147	preserve	-	{0}/{1}			
-73f8cacd73	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	157	internal-id	-				
+28c385f86e	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	157	internal-id	-				
 5812d29ebe	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	173	translate	P1	Error		錯誤	
+e4d57b88fa	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	183	translate	P1	None		無	XivChatType display name
+7fbfd4acaa	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	184	translate	P1	Debug		除錯	XivChatType display name
+acec5ec381	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	185	translate	P1	Urgent	Urgent=緊急#Addon:2251:0	緊急	XivChatType display name
+2c65bb0ed1	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	186	translate	P1	Notice		通知	XivChatType display name
+a3fb456871	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	187	translate	P1	Say	Say=說話#Addon:1907:0	說話	XivChatType display name
+e4c52bead4	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	188	translate	P1	Shout	Shout=喊話#Addon:1908:0	喊話	XivChatType display name
+c652c3c140	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	189	translate	P1	TellOutgoing	Tell=悄悄話#Addon:1909:0	發送的悄悄話	XivChatType display name
+f686cbaf2a	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	190	translate	P1	TellIncoming	Tell=悄悄話#Addon:1909:0	收到的悄悄話	XivChatType display name
+01d46ab4e3	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	191	translate	P1	Party	Party=小隊#Addon:1910:0	小隊	XivChatType display name
+7607955c49	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	192	translate	P1	Alliance	Alliance=團隊#Addon:1932:0	團隊	XivChatType display name
+5f8cfaae6d	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	193	translate	P1	Ls1	Linkshell [1]=通訊貝1#Addon:4500:0	通訊貝1	XivChatType display name
+af5733bb2c	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	194	translate	P1	Ls2	Linkshell [2]=通訊貝2#Addon:4501:0	通訊貝2	XivChatType display name
+376ffee0ff	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	195	translate	P1	Ls3	Linkshell [3]=通訊貝3#Addon:4502:0	通訊貝3	XivChatType display name
+c6dcf6ef02	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	196	translate	P1	Ls4	Linkshell [4]=通訊貝4#Addon:4503:0	通訊貝4	XivChatType display name
+1315111930	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	197	translate	P1	Ls5	Linkshell [5]=通訊貝5#Addon:4504:0	通訊貝5	XivChatType display name
+11caa11fd9	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	198	translate	P1	Ls6	Linkshell [6]=通訊貝6#Addon:4505:0	通訊貝6	XivChatType display name
+1f9bf2f0b1	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	199	translate	P1	Ls7	Linkshell [7]=通訊貝7#Addon:4506:0	通訊貝7	XivChatType display name
+73de241d67	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	200	translate	P1	Ls8	Linkshell [8]=通訊貝8#Addon:4507:0	通訊貝8	XivChatType display name
+cbf26727ad	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	201	translate	P1	FreeCompany	Free Company=公會#Addon:1933:0	公會	XivChatType display name
+8a058efc11	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	202	translate	P1	NoviceNetwork	Novice Network=新人頻道#Addon:4508:0	新人頻道	XivChatType display name
+f20f24ae67	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	203	translate	P1	CustomEmote	Emotes=情感動作#Addon:1911:0	自訂情感動作	XivChatType display name
+e228248951	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	204	translate	P1	StandardEmote	Emotes=情感動作#Addon:1911:0	標準情感動作	XivChatType display name
+12c5a75956	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	205	translate	P1	Yell	Yell=呼喊#Addon:1931:0	呼喊	XivChatType display name
+b508e67730	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	206	translate	P1	CrossParty	Cross-world Party=跨界組隊#Addon:10902:0	跨界組隊	XivChatType display name
+7946d2d80f	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	207	translate	P1	PvPTeam	PvP Team=戰隊#Addon:4398:0	戰隊	XivChatType display name
+a674219c4b	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	208	translate	P1	CrossLinkShell1	Cross-world Linkshell [1]=跨界通訊貝1#Addon:4397:0	跨界通訊貝1	XivChatType display name
+8484f779d7	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	209	translate	P1	Echo	Echo=默語#Addon:1912:0	默語	XivChatType display name
+ea9a2f91c9	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	210	translate	P1	SystemError		系統錯誤	XivChatType display name
+aaba4d012f	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	211	translate	P1	SystemMessage	System Messages=系統資訊#Addon:1913:0	系統資訊	XivChatType display name
+181a0227da	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	212	translate	P1	GatheringSystemMessage	Gathering System Messages=採集系統資訊#Addon:1915:0	採集系統資訊	XivChatType display name
+4c24195727	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	213	translate	P1	ErrorMessage	Error Messages=錯誤資訊#Addon:1916:0	錯誤資訊	XivChatType display name
+0dfd609096	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	214	translate	P1	NPCDialogue	NPC Dialogue=NPC角色對話#Addon:1917:0	NPC角色對話	XivChatType display name
+fdf678f17a	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	215	translate	P1	NPCDialogueAnnouncements	NPC Dialogue=NPC角色對話#Addon:1917:0	NPC角色對話公告	XivChatType display name
+2cd9e4a1d6	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	216	translate	P1	RetainerSale	Retainer=僱員#Addon:532:0	僱員販售	XivChatType display name
+ed25938dbc	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	217	translate	P1	CrossLinkShell2	Cross-world Linkshell [2]=跨界通訊貝2#Addon:8390:0	跨界通訊貝2	XivChatType display name
+46ed9ac527	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	218	translate	P1	CrossLinkShell3	Cross-world Linkshell [3]=跨界通訊貝3#Addon:8391:0	跨界通訊貝3	XivChatType display name
+85e93b7ed9	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	219	translate	P1	CrossLinkShell4	Cross-world Linkshell [4]=跨界通訊貝4#Addon:8392:0	跨界通訊貝4	XivChatType display name
+ff47ea4242	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	220	translate	P1	CrossLinkShell5	Cross-world Linkshell [5]=跨界通訊貝5#Addon:8393:0	跨界通訊貝5	XivChatType display name
+694e11b2e3	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	221	translate	P1	CrossLinkShell6	Cross-world Linkshell [6]=跨界通訊貝6#Addon:8394:0	跨界通訊貝6	XivChatType display name
+f328906639	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	222	translate	P1	CrossLinkShell7	Cross-world Linkshell [7]=跨界通訊貝7#Addon:8395:0	跨界通訊貝7	XivChatType display name
+fa765d4649	NotificationMaster/Gui/Notificators/ChatMessageGui.cs	223	translate	P1	CrossLinkShell8	Cross-world Linkshell [8]=跨界通訊貝8#Addon:8396:0	跨界通訊貝8	XivChatType display name
 3f35b2fbba	NotificationMaster/Gui/Notificators/CutsceneGui.cs	7	translate	P1	Enable		啟用	
 8500768093	NotificationMaster/Gui/Notificators/CutsceneGui.cs	13	translate	P1	When cutscene ends do the following if FFXIV is running in background:	cutscene=過場動畫#glossary	過場動畫結束時，若 FFXIV 在背景執行，執行以下動作：	glossary: cutscene=過場動畫
 680e2a767e	NotificationMaster/Gui/Notificators/CutsceneGui.cs	14	translate	P1	Show tray notification	tray notification=系統匣通知#glossary	顯示系統匣通知	glossary: tray notification=系統匣通知
