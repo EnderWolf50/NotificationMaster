@@ -34,8 +34,10 @@ a66a8a1533	NotificationMaster/Audio/AudioPlayer.cs	124	log	-	Stopping audio play
 3ada9510fa	NotificationMaster/Audio/AudioPlayer.cs	137	log	-	Took extra {0}ms to add audio into playlist			
 9a0bec497f	NotificationMaster/Audio/AudioSelector.cs	26	log	-	Starting file selection			
 6679f1f891	NotificationMaster/Audio/AudioSelector.cs	33	log	-	With owner: {0:X16}			
-67eb20b576	NotificationMaster/Audio/AudioSelector.cs	39	preserve	-	Media foundation formats\u0000{0}			NUL-separated OS file dialog filter
-66e61e5221	NotificationMaster/Audio/AudioSelector.cs	40	preserve	-	\u0000All files\u0000*\u0000			NUL-separated OS file dialog filter
+062a7688be	NotificationMaster/Audio/AudioSelector.cs	39	preserve	-	{0}\u0000{1}			
+a60ac321b0	NotificationMaster/Audio/AudioSelector.cs	39	translate	P1	Media foundation formats		音訊格式	
+44fee3d9c4	NotificationMaster/Audio/AudioSelector.cs	40	preserve	-	\u0000{0}\u0000*\u0000			
+46115c98f7	NotificationMaster/Audio/AudioSelector.cs	40	translate	P1	All files		所有檔案	
 7236546698	NotificationMaster/Audio/AudioSelector.cs	49	translate	P1	Select a sound file		選擇音效檔案	
 3643057edc	NotificationMaster/Audio/AudioSelector.cs	51	log	-	Preparing to call winapi			
 0734fb7152	NotificationMaster/Audio/AudioSelector.cs	59	log	-	Dialog closed			

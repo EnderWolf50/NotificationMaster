@@ -36,8 +36,8 @@ internal class AudioSelector
 
                     ofn.structSize = Marshal.SizeOf(ofn);
 
-                    ofn.filter = $"Media foundation formats\0{NotificationMasterAPI.Data.MFAudioFormats}" +
-                    $"\0All files\0*\0";
+                    ofn.filter = $"{Loc.T("Media foundation formats")}\0{NotificationMasterAPI.Data.MFAudioFormats}" +
+                    $"\0{Loc.T("All files")}\0*\0";
 
                     ofn.file = new String(new char[1024]);
                     ofn.maxFile = ofn.file.Length;
